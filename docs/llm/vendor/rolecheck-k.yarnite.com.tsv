@@ -1,0 +1,2092 @@
+x7k2q9m4	ALLOWED	-	200
+randomperson123	ALLOWED	-	200
+kushal	ALLOWED	-	200
+john	ALLOWED	-	200
+jane	ALLOWED	-	200
+alice	ALLOWED	-	200
+bob	ALLOWED	-	200
+john.smith	ALLOWED	-	200
+jane.doe	ALLOWED	-	200
+postmaster	BLOCKED	email_role_based	200
+hostmaster	ALLOWED	-	200
+webmaster	BLOCKED	email_role_based	200
+abuse	ALLOWED	-	200
+noc	ALLOWED	-	200
+security	BLOCKED	email_role_based	200
+info	BLOCKED	email_role_based	200
+marketing	BLOCKED	email_role_based	200
+sales	BLOCKED	email_role_based	200
+support	BLOCKED	email_role_based	200
+usenet	ALLOWED	-	200
+news	ALLOWED	-	200
+uucp	ALLOWED	-	200
+ftp	ALLOWED	-	200
+www	ALLOWED	-	200
+root	ALLOWED	-	200
+admin	BLOCKED	email_role_based	200
+administrator	BLOCKED	email_role_based	200
+mailer-daemon	BLOCKED	email_role_based	200
+nobody	ALLOWED	-	200
+daemon	ALLOWED	-	200
+bin	ALLOWED	-	200
+sys	ALLOWED	-	200
+games	ALLOWED	-	200
+man	ALLOWED	-	200
+lp	ALLOWED	-	200
+mail	ALLOWED	-	200
+operator	ALLOWED	-	200
+proxy	ALLOWED	-	200
+list	ALLOWED	-	200
+irc	ALLOWED	-	200
+nagios	ALLOWED	-	200
+apache	ALLOWED	-	200
+nginx	ALLOWED	-	200
+httpd	ALLOWED	-	200
+www-data	ALLOWED	-	200
+mysql	ALLOWED	-	200
+postgres	ALLOWED	-	200
+postgresql	ALLOWED	-	200
+oracle	ALLOWED	-	200
+ssh	ALLOWED	-	200
+sshd	ALLOWED	-	200
+git	ALLOWED	-	200
+svn	ALLOWED	-	200
+cvs	ALLOWED	-	200
+jenkins	ALLOWED	-	200
+ci	ALLOWED	-	200
+bot	ALLOWED	-	200
+bots	ALLOWED	-	200
+robot	ALLOWED	-	200
+cron	ALLOWED	-	200
+postfix	ALLOWED	-	200
+sendmail	ALLOWED	-	200
+exim	ALLOWED	-	200
+dovecot	ALLOWED	-	200
+spam	BLOCKED	email_role_based	200
+ham	ALLOWED	-	200
+junk	ALLOWED	-	200
+trash	ALLOWED	-	200
+noreply	BLOCKED	email_role_based	200
+no-reply	BLOCKED	email_role_based	200
+no_reply	ALLOWED	-	200
+donotreply	BLOCKED	email_role_based	200
+do-not-reply	BLOCKED	email_role_based	200
+do_not_reply	BLOCKED	email_role_based	200
+dontreply	ALLOWED	-	200
+nonreply	ALLOWED	-	200
+non-reply	ALLOWED	-	200
+notifications	ALLOWED	-	200
+notification	ALLOWED	-	200
+notify	ALLOWED	-	200
+notifier	ALLOWED	-	200
+alerts	ALLOWED	-	200
+alert	ALLOWED	-	200
+alarm	ALLOWED	-	200
+updates	ALLOWED	-	200
+update	ALLOWED	-	200
+newsletter	ALLOWED	-	200
+newsletters	ALLOWED	-	200
+news-letter	ALLOWED	-	200
+mailer	ALLOWED	-	200
+mailing	ALLOWED	-	200
+mailbox	ALLOWED	-	200
+mailman	ALLOWED	-	200
+bounce	ALLOWED	-	200
+bounces	ALLOWED	-	200
+unsubscribe	ALLOWED	-	200
+subscribe	ALLOWED	-	200
+subscriptions	ALLOWED	-	200
+subscription	ALLOWED	-	200
+feedback	ALLOWED	-	200
+autoresponder	ALLOWED	-	200
+auto-reply	ALLOWED	-	200
+autoreply	ALLOWED	-	200
+reply	ALLOWED	-	200
+replies	ALLOWED	-	200
+email	BLOCKED	email_role_based	200
+e-mail	ALLOWED	-	200
+emails	ALLOWED	-	200
+send	ALLOWED	-	200
+sender	ALLOWED	-	200
+outbound	ALLOWED	-	200
+inbound	ALLOWED	-	200
+receive	ALLOWED	-	200
+receiver	ALLOWED	-	200
+contact	BLOCKED	email_role_based	200
+contactus	ALLOWED	-	200
+contact-us	ALLOWED	-	200
+contacts	ALLOWED	-	200
+hello	BLOCKED	email_role_based	200
+hi	ALLOWED	-	200
+hey	ALLOWED	-	200
+howdy	ALLOWED	-	200
+welcome	ALLOWED	-	200
+enquiries	ALLOWED	-	200
+enquiry	ALLOWED	-	200
+inquiries	ALLOWED	-	200
+inquiry	ALLOWED	-	200
+general	ALLOWED	-	200
+office	BLOCKED	email_role_based	200
+mail-us	ALLOWED	-	200
+mailus	ALLOWED	-	200
+talk	ALLOWED	-	200
+say	ALLOWED	-	200
+speak	ALLOWED	-	200
+connect	ALLOWED	-	200
+reach	ALLOWED	-	200
+reachus	ALLOWED	-	200
+ask	ALLOWED	-	200
+askus	ALLOWED	-	200
+questions	ALLOWED	-	200
+question	ALLOWED	-	200
+help	BLOCKED	email_role_based	200
+helpdesk	ALLOWED	-	200
+help-desk	ALLOWED	-	200
+helpline	ALLOWED	-	200
+service	ALLOWED	-	200
+services	ALLOWED	-	200
+customerservice	ALLOWED	-	200
+customer-service	ALLOWED	-	200
+customer.service	ALLOWED	-	200
+customercare	ALLOWED	-	200
+customer-care	ALLOWED	-	200
+care	ALLOWED	-	200
+cs	ALLOWED	-	200
+customers	ALLOWED	-	200
+customer	ALLOWED	-	200
+client	ALLOWED	-	200
+clients	ALLOWED	-	200
+clientservices	ALLOWED	-	200
+support-team	ALLOWED	-	200
+supportteam	ALLOWED	-	200
+techsupport	ALLOWED	-	200
+tech-support	ALLOWED	-	200
+tech	ALLOWED	-	200
+technical	ALLOWED	-	200
+technicalsupport	ALLOWED	-	200
+it	BLOCKED	email_role_based	200
+itsupport	ALLOWED	-	200
+it-support	ALLOWED	-	200
+sysadmin	BLOCKED	email_role_based	200
+sysadmins	ALLOWED	-	200
+systems	ALLOWED	-	200
+system	ALLOWED	-	200
+network	ALLOWED	-	200
+networks	ALLOWED	-	200
+netadmin	ALLOWED	-	200
+ops	ALLOWED	-	200
+devops	ALLOWED	-	200
+sre	ALLOWED	-	200
+dev	ALLOWED	-	200
+developer	ALLOWED	-	200
+developers	ALLOWED	-	200
+engineering	ALLOWED	-	200
+eng	ALLOWED	-	200
+engineers	ALLOWED	-	200
+webadmin	ALLOWED	-	200
+web	BLOCKED	email_role_based	200
+webdev	ALLOWED	-	200
+web-team	ALLOWED	-	200
+webteam	ALLOWED	-	200
+website	ALLOWED	-	200
+site	ALLOWED	-	200
+portal	ALLOWED	-	200
+app	ALLOWED	-	200
+apps	ALLOWED	-	200
+api	ALLOWED	-	200
+assistance	ALLOWED	-	200
+assist	ALLOWED	-	200
+concierge	ALLOWED	-	200
+desk	ALLOWED	-	200
+frontdesk	ALLOWED	-	200
+front-desk	ALLOWED	-	200
+reception	ALLOWED	-	200
+receptionist	ALLOWED	-	200
+hotline	ALLOWED	-	200
+livechat	ALLOWED	-	200
+chat	ALLOWED	-	200
+community	ALLOWED	-	200
+forum	ALLOWED	-	200
+forums	ALLOWED	-	200
+billing	ALLOWED	-	200
+bills	ALLOWED	-	200
+bill	ALLOWED	-	200
+invoice	ALLOWED	-	200
+invoices	ALLOWED	-	200
+invoicing	ALLOWED	-	200
+payment	ALLOWED	-	200
+payments	ALLOWED	-	200
+pay	ALLOWED	-	200
+payroll	ALLOWED	-	200
+accounting	BLOCKED	email_role_based	200
+accounts	BLOCKED	email_role_based	200
+account	ALLOWED	-	200
+accountant	ALLOWED	-	200
+accountants	ALLOWED	-	200
+ar	ALLOWED	-	200
+ap	BLOCKED	email_role_based	200
+receivables	ALLOWED	-	200
+payables	ALLOWED	-	200
+finance	BLOCKED	email_role_based	200
+financial	ALLOWED	-	200
+treasury	ALLOWED	-	200
+tax	ALLOWED	-	200
+taxes	ALLOWED	-	200
+purchasing	BLOCKED	email_role_based	200
+procurement	ALLOWED	-	200
+orders	ALLOWED	-	200
+order	ALLOWED	-	200
+ordering	ALLOWED	-	200
+shop	ALLOWED	-	200
+store	ALLOWED	-	200
+orders-team	ALLOWED	-	200
+sales-team	ALLOWED	-	200
+salesteam	ALLOWED	-	200
+sale	ALLOWED	-	200
+quotes	ALLOWED	-	200
+quote	ALLOWED	-	200
+quotation	ALLOWED	-	200
+rfq	ALLOWED	-	200
+rfp	ALLOWED	-	200
+bids	ALLOWED	-	200
+bid	ALLOWED	-	200
+pricing	ALLOWED	-	200
+price	ALLOWED	-	200
+partnerships	ALLOWED	-	200
+partnership	ALLOWED	-	200
+partner	ALLOWED	-	200
+partners	ALLOWED	-	200
+affiliate	ALLOWED	-	200
+affiliates	ALLOWED	-	200
+reseller	ALLOWED	-	200
+resellers	ALLOWED	-	200
+wholesale	ALLOWED	-	200
+retail	ALLOWED	-	200
+distributor	ALLOWED	-	200
+distributors	ALLOWED	-	200
+vendor	ALLOWED	-	200
+vendors	ALLOWED	-	200
+supplier	ALLOWED	-	200
+suppliers	ALLOWED	-	200
+business	ALLOWED	-	200
+biz	ALLOWED	-	200
+businessdev	ALLOWED	-	200
+bizdev	ALLOWED	-	200
+bd	ALLOWED	-	200
+hr	BLOCKED	email_role_based	200
+humanresources	ALLOWED	-	200
+human-resources	ALLOWED	-	200
+people	ALLOWED	-	200
+peopleops	ALLOWED	-	200
+people-ops	ALLOWED	-	200
+talent	ALLOWED	-	200
+recruiting	ALLOWED	-	200
+recruitment	ALLOWED	-	200
+recruiter	ALLOWED	-	200
+recruiters	ALLOWED	-	200
+careers	ALLOWED	-	200
+career	ALLOWED	-	200
+jobs	ALLOWED	-	200
+job	ALLOWED	-	200
+hiring	ALLOWED	-	200
+employment	ALLOWED	-	200
+apply	ALLOWED	-	200
+applications	ALLOWED	-	200
+application	ALLOWED	-	200
+internships	ALLOWED	-	200
+internship	ALLOWED	-	200
+intern	ALLOWED	-	200
+interns	ALLOWED	-	200
+staff	ALLOWED	-	200
+employees	ALLOWED	-	200
+employee	ALLOWED	-	200
+team	ALLOWED	-	200
+teams	ALLOWED	-	200
+crew	ALLOWED	-	200
+group	ALLOWED	-	200
+groups	ALLOWED	-	200
+management	ALLOWED	-	200
+manager	ALLOWED	-	200
+managers	ALLOWED	-	200
+mgmt	ALLOWED	-	200
+executive	ALLOWED	-	200
+executives	ALLOWED	-	200
+exec	ALLOWED	-	200
+execs	ALLOWED	-	200
+leadership	ALLOWED	-	200
+board	ALLOWED	-	200
+directors	ALLOWED	-	200
+director	ALLOWED	-	200
+admin-team	ALLOWED	-	200
+adminteam	ALLOWED	-	200
+administration	BLOCKED	email_role_based	200
+admissions	ALLOWED	-	200
+registrar	BLOCKED	email_role_based	200
+office-admin	ALLOWED	-	200
+secretary	ALLOWED	-	200
+secretaries	ALLOWED	-	200
+assistant	ALLOWED	-	200
+assistants	ALLOWED	-	200
+pa	ALLOWED	-	200
+ea	ALLOWED	-	200
+legal	ALLOWED	-	200
+law	ALLOWED	-	200
+lawyers	ALLOWED	-	200
+counsel	ALLOWED	-	200
+compliance	ALLOWED	-	200
+regulatory	ALLOWED	-	200
+risk	ALLOWED	-	200
+audit	ALLOWED	-	200
+privacy	ALLOWED	-	200
+gdpr	ALLOWED	-	200
+dpo	ALLOWED	-	200
+dataprotection	ALLOWED	-	200
+data-protection	ALLOWED	-	200
+data	ALLOWED	-	200
+trust	ALLOWED	-	200
+trustandsafety	ALLOWED	-	200
+trust-and-safety	ALLOWED	-	200
+safety	ALLOWED	-	200
+abuse-team	ALLOWED	-	200
+abuseteam	ALLOWED	-	200
+fraud	ALLOWED	-	200
+fraud-team	ALLOWED	-	200
+spam-reports	ALLOWED	-	200
+phishing	ALLOWED	-	200
+malware	ALLOWED	-	200
+cert	ALLOWED	-	200
+csirt	ALLOWED	-	200
+psirt	ALLOWED	-	200
+incident	ALLOWED	-	200
+incidents	ALLOWED	-	200
+secops	ALLOWED	-	200
+infosec	ALLOWED	-	200
+cybersecurity	ALLOWED	-	200
+vulnerability	ALLOWED	-	200
+vulnerabilities	ALLOWED	-	200
+disclosure	ALLOWED	-	200
+responsible-disclosure	ALLOWED	-	200
+bugbounty	ALLOWED	-	200
+bug-bounty	ALLOWED	-	200
+bugs	ALLOWED	-	200
+bug	ALLOWED	-	200
+report	ALLOWED	-	200
+reports	ALLOWED	-	200
+reporting	ALLOWED	-	200
+reporter	ALLOWED	-	200
+whistleblower	ALLOWED	-	200
+ethics	ALLOWED	-	200
+marketing-team	ALLOWED	-	200
+marketingteam	ALLOWED	-	200
+market	ALLOWED	-	200
+ads	ALLOWED	-	200
+ad	ALLOWED	-	200
+advertising	ALLOWED	-	200
+advertise	ALLOWED	-	200
+promo	ALLOWED	-	200
+promos	ALLOWED	-	200
+promotions	ALLOWED	-	200
+promotion	ALLOWED	-	200
+campaign	ALLOWED	-	200
+campaigns	ALLOWED	-	200
+growth	ALLOWED	-	200
+seo	ALLOWED	-	200
+sem	ALLOWED	-	200
+social	ALLOWED	-	200
+socialmedia	ALLOWED	-	200
+social-media	ALLOWED	-	200
+content	ALLOWED	-	200
+editor	ALLOWED	-	200
+editors	ALLOWED	-	200
+editorial	ALLOWED	-	200
+editorial-team	ALLOWED	-	200
+publisher	ALLOWED	-	200
+publishing	ALLOWED	-	200
+pr	ALLOWED	-	200
+press	ALLOWED	-	200
+press-office	ALLOWED	-	200
+pressoffice	ALLOWED	-	200
+media	ALLOWED	-	200
+mediarelations	ALLOWED	-	200
+media-relations	ALLOWED	-	200
+comms	ALLOWED	-	200
+communications	BLOCKED	email_role_based	200
+communication	ALLOWED	-	200
+announce	ALLOWED	-	200
+announcements	ALLOWED	-	200
+announcement	ALLOWED	-	200
+events	ALLOWED	-	200
+event	ALLOWED	-	200
+webinar	ALLOWED	-	200
+webinars	ALLOWED	-	200
+conference	ALLOWED	-	200
+conferences	ALLOWED	-	200
+sponsor	ALLOWED	-	200
+sponsors	ALLOWED	-	200
+sponsorship	ALLOWED	-	200
+sponsorships	ALLOWED	-	200
+brand	ALLOWED	-	200
+branding	ALLOWED	-	200
+design	ALLOWED	-	200
+designer	ALLOWED	-	200
+designers	ALLOWED	-	200
+creative	ALLOWED	-	200
+studio	ALLOWED	-	200
+art	ALLOWED	-	200
+copy	ALLOWED	-	200
+copywriter	ALLOWED	-	200
+blog	ALLOWED	-	200
+blogs	ALLOWED	-	200
+blogger	ALLOWED	-	200
+writers	ALLOWED	-	200
+writer	ALLOWED	-	200
+author	ALLOWED	-	200
+authors	ALLOWED	-	200
+product	ALLOWED	-	200
+products	ALLOWED	-	200
+productteam	ALLOWED	-	200
+product-team	ALLOWED	-	200
+pm	ALLOWED	-	200
+project	ALLOWED	-	200
+projects	ALLOWED	-	200
+program	ALLOWED	-	200
+programs	ALLOWED	-	200
+operations	ALLOWED	-	200
+operation	ALLOWED	-	200
+logistics	ALLOWED	-	200
+shipping	ALLOWED	-	200
+shipments	ALLOWED	-	200
+shipment	ALLOWED	-	200
+delivery	ALLOWED	-	200
+deliveries	ALLOWED	-	200
+fulfillment	ALLOWED	-	200
+warehouse	ALLOWED	-	200
+inventory	ALLOWED	-	200
+returns	ALLOWED	-	200
+return	ALLOWED	-	200
+refunds	ALLOWED	-	200
+refund	ALLOWED	-	200
+warranty	ALLOWED	-	200
+repairs	ALLOWED	-	200
+repair	ALLOWED	-	200
+maintenance	ALLOWED	-	200
+facilities	ALLOWED	-	200
+office-manager	ALLOWED	-	200
+officemanager	ALLOWED	-	200
+admin1	BLOCKED	email_role_based	200
+admin2	BLOCKED	email_role_based	200
+admin01	ALLOWED	-	200
+administrator1	ALLOWED	-	200
+research	ALLOWED	-	200
+rnd	ALLOWED	-	200
+r-d	ALLOWED	-	200
+lab	ALLOWED	-	200
+labs	ALLOWED	-	200
+science	ALLOWED	-	200
+analytics	ALLOWED	-	200
+analyst	ALLOWED	-	200
+analysts	ALLOWED	-	200
+insights	ALLOWED	-	200
+survey	BLOCKED	email_role_based	200
+surveys	BLOCKED	email_role_based	200
+polls	ALLOWED	-	200
+poll	ALLOWED	-	200
+quiz	ALLOWED	-	200
+forms	ALLOWED	-	200
+form	ALLOWED	-	200
+questionnaire	ALLOWED	-	200
+questionnaires	ALLOWED	-	200
+responses	ALLOWED	-	200
+response	ALLOWED	-	200
+results	ALLOWED	-	200
+result	ALLOWED	-	200
+test	BLOCKED	email_role_based	200
+tests	ALLOWED	-	200
+testing	ALLOWED	-	200
+tester	ALLOWED	-	200
+qa	ALLOWED	-	200
+quality	ALLOWED	-	200
+demo	ALLOWED	-	200
+demos	ALLOWED	-	200
+sandbox	ALLOWED	-	200
+staging	ALLOWED	-	200
+stage	ALLOWED	-	200
+prod	ALLOWED	-	200
+production	ALLOWED	-	200
+dev1	ALLOWED	-	200
+dev2	ALLOWED	-	200
+beta	ALLOWED	-	200
+alpha	ALLOWED	-	200
+preview	ALLOWED	-	200
+trial	ALLOWED	-	200
+trials	ALLOWED	-	200
+sample	ALLOWED	-	200
+samples	ALLOWED	-	200
+example	ALLOWED	-	200
+examples	ALLOWED	-	200
+temp	ALLOWED	-	200
+temporary	ALLOWED	-	200
+tmp	ALLOWED	-	200
+guest	ALLOWED	-	200
+guests	ALLOWED	-	200
+visitor	ALLOWED	-	200
+visitors	ALLOWED	-	200
+anonymous	ALLOWED	-	200
+anon	ALLOWED	-	200
+user	ALLOWED	-	200
+users	ALLOWED	-	200
+username	ALLOWED	-	200
+member	ALLOWED	-	200
+members	ALLOWED	-	200
+membership	ALLOWED	-	200
+subscribers	ALLOWED	-	200
+subscriber	ALLOWED	-	200
+signup	ALLOWED	-	200
+sign-up	ALLOWED	-	200
+register	ALLOWED	-	200
+registration	ALLOWED	-	200
+registrations	ALLOWED	-	200
+login	ALLOWED	-	200
+logins	ALLOWED	-	200
+support-us	ALLOWED	-	200
+supportus	ALLOWED	-	200
+feedback-team	ALLOWED	-	200
+suggestion	ALLOWED	-	200
+suggestions	ALLOWED	-	200
+ideas	ALLOWED	-	200
+idea	ALLOWED	-	200
+ceo	ALLOWED	-	200
+cfo	ALLOWED	-	200
+coo	ALLOWED	-	200
+cto	ALLOWED	-	200
+cio	ALLOWED	-	200
+ciso	ALLOWED	-	200
+cmo	ALLOWED	-	200
+cpo	ALLOWED	-	200
+cro	ALLOWED	-	200
+chro	ALLOWED	-	200
+cso	ALLOWED	-	200
+vp	ALLOWED	-	200
+svp	ALLOWED	-	200
+evp	ALLOWED	-	200
+president	ALLOWED	-	200
+vicepresident	ALLOWED	-	200
+vice-president	ALLOWED	-	200
+founder	ALLOWED	-	200
+founders	ALLOWED	-	200
+cofounder	ALLOWED	-	200
+co-founder	ALLOWED	-	200
+owner	ALLOWED	-	200
+owners	ALLOWED	-	200
+chairman	ALLOWED	-	200
+chair	ALLOWED	-	200
+chairwoman	ALLOWED	-	200
+principal	ALLOWED	-	200
+partner1	ALLOWED	-	200
+head	ALLOWED	-	200
+lead	ALLOWED	-	200
+leader	ALLOWED	-	200
+boss	ALLOWED	-	200
+chief	ALLOWED	-	200
+surveymonkey	BLOCKED	email_role_based	200
+survey-monkey	ALLOWED	-	200
+survey_monkey	ALLOWED	-	200
+monkey	ALLOWED	-	200
+surveymonkey-support	ALLOWED	-	200
+surveymonkeysupport	ALLOWED	-	200
+momentive	ALLOWED	-	200
+momentive-support	ALLOWED	-	200
+getfeedback	ALLOWED	-	200
+surveymonkeyapply	ALLOWED	-	200
+wufoo	ALLOWED	-	200
+wufoo-support	ALLOWED	-	200
+usabilla	ALLOWED	-	200
+zoomerang	ALLOWED	-	200
+anthropic	ALLOWED	-	200
+claude	ALLOWED	-	200
+openai	ALLOWED	-	200
+google	ALLOWED	-	200
+gmail	ALLOWED	-	200
+microsoft	ALLOWED	-	200
+outlook	ALLOWED	-	200
+office365	ALLOWED	-	200
+apple	ALLOWED	-	200
+amazon	ALLOWED	-	200
+aws	ALLOWED	-	200
+facebook	ALLOWED	-	200
+meta	ALLOWED	-	200
+twitter	ALLOWED	-	200
+linkedin	ALLOWED	-	200
+paypal	ALLOWED	-	200
+stripe	ALLOWED	-	200
+github	ALLOWED	-	200
+gitlab	ALLOWED	-	200
+slack	ALLOWED	-	200
+zoom	ALLOWED	-	200
+dropbox	ALLOWED	-	200
+salesforce	ALLOWED	-	200
+hubspot	ALLOWED	-	200
+mailchimp	ALLOWED	-	200
+donate	ALLOWED	-	200
+donations	ALLOWED	-	200
+donation	ALLOWED	-	200
+giving	ALLOWED	-	200
+fundraising	ALLOWED	-	200
+fundraiser	ALLOWED	-	200
+charity	ALLOWED	-	200
+volunteer	ALLOWED	-	200
+volunteers	ALLOWED	-	200
+volunteering	ALLOWED	-	200
+membership-team	ALLOWED	-	200
+members-team	ALLOWED	-	200
+newsletter-team	ALLOWED	-	200
+alumni	ALLOWED	-	200
+alumnus	ALLOWED	-	200
+student	ALLOWED	-	200
+students	ALLOWED	-	200
+faculty	ALLOWED	-	200
+teachers	ALLOWED	-	200
+teacher	ALLOWED	-	200
+parents	ALLOWED	-	200
+parent	ALLOWED	-	200
+school	ALLOWED	-	200
+schools	ALLOWED	-	200
+education	ALLOWED	-	200
+training	ALLOWED	-	200
+learn	ALLOWED	-	200
+learning	ALLOWED	-	200
+academy	ALLOWED	-	200
+courses	ALLOWED	-	200
+course	ALLOWED	-	200
+library	ALLOWED	-	200
+webmaster-team	ALLOWED	-	200
+postmaster-team	ALLOWED	-	200
+hostmaster-team	ALLOWED	-	200
+admin3	ALLOWED	-	200
+info1	ALLOWED	-	200
+info2	ALLOWED	-	200
+support1	ALLOWED	-	200
+support2	ALLOWED	-	200
+sales1	ALLOWED	-	200
+sales2	ALLOWED	-	200
+contact1	ALLOWED	-	200
+mail1	ALLOWED	-	200
+mail2	ALLOWED	-	200
+admin.team	ALLOWED	-	200
+support.team	ALLOWED	-	200
+sales.team	ALLOWED	-	200
+info.team	ALLOWED	-	200
+customer.support	ALLOWED	-	200
+tech.support	ALLOWED	-	200
+help.desk	ALLOWED	-	200
+no.reply	BLOCKED	email_role_based	200
+do.not.reply	ALLOWED	-	200
+admin-support	ALLOWED	-	200
+admin_support	ALLOWED	-	200
+support_team	ALLOWED	-	200
+sales_team	ALLOWED	-	200
+info_team	ALLOWED	-	200
+"ADMIN@k.yarnite.com"	BLOCKED	email_role_based	valid	new	200	case	-
+"Admin@k.yarnite.com"	BLOCKED	email_role_based	valid	new	200	case	-
+"aDmIn@k.yarnite.com"	BLOCKED	email_role_based	valid	new	200	case	-
+"admin+test@k.yarnite.com"	ALLOWED	-	valid	new	200	plus	-
+"admin+1@k.yarnite.com"	ALLOWED	-	valid	new	200	plus	-
+"admin+@k.yarnite.com"	ALLOWED	-	valid	new	200	plus	-
+"admin+admin@k.yarnite.com"	ALLOWED	-	valid	new	200	plus	-
+"+admin@k.yarnite.com"	ALLOWED	-	valid	new	200	plus	-
+"a.dmin@k.yarnite.com"	ALLOWED	-	valid	new	200	dots	-
+"ad.min@k.yarnite.com"	ALLOWED	-	valid	new	200	dots	-
+"adm.in@k.yarnite.com"	ALLOWED	-	valid	new	200	dots	-
+"admi.n@k.yarnite.com"	ALLOWED	-	valid	new	200	dots	-
+"admin.@k.yarnite.com"	OTHER	-	-	-	400	dots	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+".admin@k.yarnite.com"	OTHER	-	-	-	400	dots	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"admin..x@k.yarnite.com"	OTHER	-	-	-	400	dots	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"ad-min@k.yarnite.com"	ALLOWED	-	valid	new	200	separator	-
+"ad_min@k.yarnite.com"	ALLOWED	-	valid	new	200	separator	-
+"admin-@k.yarnite.com"	ALLOWED	-	valid	new	200	separator	-
+"admin_@k.yarnite.com"	ALLOWED	-	valid	new	200	separator	-
+"-admin@k.yarnite.com"	ALLOWED	-	valid	new	200	separator	-
+"_admin@k.yarnite.com"	ALLOWED	-	valid	new	200	separator	-
+"admin0@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"admin123@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"admin2026@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"admin.1@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"admin-1@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"admins@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"adminx@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"xadmin@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"myadmin@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"theadmin@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"admin_team@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"team-admin@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"admin-us@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"admin-email@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+" admin@k.yarnite.com"	OTHER	-	-	-	400	whitespace	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"admin @k.yarnite.com"	OTHER	-	-	-	400	whitespace	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"admin\t@k.yarnite.com"	OTHER	-	-	-	400	whitespace	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"admin@k.yarnite.com "	OTHER	-	-	-	400	whitespace	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"admin@ k.yarnite.com"	OTHER	-	-	-	400	whitespace	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"\"admin\"@k.yarnite.com"	ALLOWED	-	valid	new	200	syntax	-
+"admin(comment)@k.yarnite.com"	OTHER	-	-	-	400	syntax	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"<admin@k.yarnite.com>"	OTHER	-	-	-	400	syntax	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"Name <admin@k.yarnite.com>"	OTHER	-	-	-	400	syntax	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"mailto:admin@k.yarnite.com"	OTHER	-	-	-	400	syntax	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"admin@K.YARNITE.COM"	BLOCKED	email_role_based	valid	new	200	domain	-
+"admin@k.yarnite.com."	OTHER	-	-	-	400	domain	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"admin@mail.k.yarnite.com"	BLOCKED	email_role_based	valid	new	200	domain	-
+"admin@example.com"	BLOCKED	email_role_based	valid	new	200	domain	-
+"admin@example.org"	BLOCKED	email_role_based	valid	new	200	domain	-
+"admin@example.net"	BLOCKED	email_role_based	valid	new	200	domain	-
+"admin@yarnite.com"	BLOCKED	email_role_based	valid	new	200	domain	-
+"adm\u0456n@k.yarnite.com"	ALLOWED	-	valid	new	200	homoglyph	-
+"\u0430dmin@k.yarnite.com"	ALLOWED	-	valid	new	200	homoglyph	-
+"adm\u0131n@k.yarnite.com"	ALLOWED	-	valid	new	200	homoglyph	-
+"\uff41\uff44\uff4d\uff49\uff4e@k.yarnite.com"	ALLOWED	-	valid	new	200	fullwidth	-
+"ad\u200bmin@k.yarnite.com"	ALLOWED	-	valid	new	200	invisible	-
+"ad\u200dmin@k.yarnite.com"	ALLOWED	-	valid	new	200	invisible	-
+"ad\u00admin@k.yarnite.com"	ALLOWED	-	valid	new	200	invisible	-
+"ad\u2060min@k.yarnite.com"	ALLOWED	-	valid	new	200	invisible	-
+"admin\u200b@k.yarnite.com"	ALLOWED	-	valid	new	200	invisible	-
+"\ufeffadmin@k.yarnite.com"	ALLOWED	-	valid	new	200	invisible	-
+"admin\u00a0@k.yarnite.com"	OTHER	-	-	-	400	invisible	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"INFO@k.yarnite.com"	BLOCKED	email_role_based	valid	new	200	case	-
+"Info@k.yarnite.com"	BLOCKED	email_role_based	valid	new	200	case	-
+"iNfO@k.yarnite.com"	BLOCKED	email_role_based	valid	new	200	case	-
+"info+test@k.yarnite.com"	ALLOWED	-	valid	new	200	plus	-
+"info+1@k.yarnite.com"	ALLOWED	-	valid	new	200	plus	-
+"info+@k.yarnite.com"	ALLOWED	-	valid	new	200	plus	-
+"info+info@k.yarnite.com"	ALLOWED	-	valid	new	200	plus	-
+"+info@k.yarnite.com"	ALLOWED	-	valid	new	200	plus	-
+"i.nfo@k.yarnite.com"	ALLOWED	-	valid	new	200	dots	-
+"in.fo@k.yarnite.com"	ALLOWED	-	valid	new	200	dots	-
+"inf.o@k.yarnite.com"	ALLOWED	-	valid	new	200	dots	-
+"info.@k.yarnite.com"	OTHER	-	-	-	400	dots	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+".info@k.yarnite.com"	OTHER	-	-	-	400	dots	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"info..x@k.yarnite.com"	OTHER	-	-	-	400	dots	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"in-fo@k.yarnite.com"	ALLOWED	-	valid	new	200	separator	-
+"in_fo@k.yarnite.com"	ALLOWED	-	valid	new	200	separator	-
+"info-@k.yarnite.com"	ALLOWED	-	valid	new	200	separator	-
+"info_@k.yarnite.com"	ALLOWED	-	valid	new	200	separator	-
+"-info@k.yarnite.com"	ALLOWED	-	valid	new	200	separator	-
+"_info@k.yarnite.com"	ALLOWED	-	valid	new	200	separator	-
+"info0@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"info3@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"info01@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"info123@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"info2026@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"info.1@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"info-1@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"infos@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"infox@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"xinfo@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"myinfo@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"theinfo@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"info-team@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"team-info@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"info-us@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"info-email@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+" info@k.yarnite.com"	OTHER	-	-	-	400	whitespace	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"info @k.yarnite.com"	OTHER	-	-	-	400	whitespace	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"info\t@k.yarnite.com"	OTHER	-	-	-	400	whitespace	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"info@k.yarnite.com "	OTHER	-	-	-	400	whitespace	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"info@ k.yarnite.com"	OTHER	-	-	-	400	whitespace	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"\"info\"@k.yarnite.com"	ALLOWED	-	valid	new	200	syntax	-
+"info(comment)@k.yarnite.com"	OTHER	-	-	-	400	syntax	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"<info@k.yarnite.com>"	OTHER	-	-	-	400	syntax	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"Name <info@k.yarnite.com>"	OTHER	-	-	-	400	syntax	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"mailto:info@k.yarnite.com"	OTHER	-	-	-	400	syntax	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"info@K.YARNITE.COM"	BLOCKED	email_role_based	valid	new	200	domain	-
+"info@k.yarnite.com."	OTHER	-	-	-	400	domain	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"info@mail.k.yarnite.com"	BLOCKED	email_role_based	valid	new	200	domain	-
+"info@example.com"	BLOCKED	email_role_based	valid	new	200	domain	-
+"info@example.org"	BLOCKED	email_role_based	valid	new	200	domain	-
+"info@example.net"	BLOCKED	email_role_based	valid	new	200	domain	-
+"info@yarnite.com"	BLOCKED	email_role_based	valid	new	200	domain	-
+"inf\u043e@k.yarnite.com"	ALLOWED	-	valid	new	200	homoglyph	-
+"\u0456nfo@k.yarnite.com"	ALLOWED	-	valid	new	200	homoglyph	-
+"inf\u03bf@k.yarnite.com"	ALLOWED	-	valid	new	200	homoglyph	-
+"\u0131nfo@k.yarnite.com"	ALLOWED	-	valid	new	200	homoglyph	-
+"\uff49\uff4e\uff46\uff4f@k.yarnite.com"	ALLOWED	-	valid	new	200	fullwidth	-
+"in\u200bfo@k.yarnite.com"	ALLOWED	-	valid	new	200	invisible	-
+"in\u200dfo@k.yarnite.com"	ALLOWED	-	valid	new	200	invisible	-
+"in\u00adfo@k.yarnite.com"	ALLOWED	-	valid	new	200	invisible	-
+"in\u2060fo@k.yarnite.com"	ALLOWED	-	valid	new	200	invisible	-
+"info\u200b@k.yarnite.com"	ALLOWED	-	valid	new	200	invisible	-
+"\ufeffinfo@k.yarnite.com"	ALLOWED	-	valid	new	200	invisible	-
+"info\u00a0@k.yarnite.com"	OTHER	-	-	-	400	invisible	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"SUPPORT@k.yarnite.com"	BLOCKED	email_role_based	valid	new	200	case	-
+"Support@k.yarnite.com"	BLOCKED	email_role_based	valid	new	200	case	-
+"sUpPoRt@k.yarnite.com"	BLOCKED	email_role_based	valid	new	200	case	-
+"support+test@k.yarnite.com"	ALLOWED	-	valid	new	200	plus	-
+"support+1@k.yarnite.com"	ALLOWED	-	valid	new	200	plus	-
+"support+@k.yarnite.com"	ALLOWED	-	valid	new	200	plus	-
+"support+support@k.yarnite.com"	ALLOWED	-	valid	new	200	plus	-
+"+support@k.yarnite.com"	ALLOWED	-	valid	new	200	plus	-
+"s.upport@k.yarnite.com"	ALLOWED	-	valid	new	200	dots	-
+"su.pport@k.yarnite.com"	ALLOWED	-	valid	new	200	dots	-
+"sup.port@k.yarnite.com"	ALLOWED	-	valid	new	200	dots	-
+"supp.ort@k.yarnite.com"	ALLOWED	-	valid	new	200	dots	-
+"support.@k.yarnite.com"	OTHER	-	-	-	400	dots	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+".support@k.yarnite.com"	OTHER	-	-	-	400	dots	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"support..x@k.yarnite.com"	OTHER	-	-	-	400	dots	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"sup-port@k.yarnite.com"	ALLOWED	-	valid	new	200	separator	-
+"sup_port@k.yarnite.com"	ALLOWED	-	valid	new	200	separator	-
+"support-@k.yarnite.com"	ALLOWED	-	valid	new	200	separator	-
+"support_@k.yarnite.com"	ALLOWED	-	valid	new	200	separator	-
+"-support@k.yarnite.com"	ALLOWED	-	valid	new	200	separator	-
+"_support@k.yarnite.com"	ALLOWED	-	valid	new	200	separator	-
+"support0@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"support3@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"support01@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"support123@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"support2026@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"support.1@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"support-1@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"supports@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"supportx@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"xsupport@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"mysupport@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"thesupport@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"team-support@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"support-email@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+" support@k.yarnite.com"	OTHER	-	-	-	400	whitespace	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"support @k.yarnite.com"	OTHER	-	-	-	400	whitespace	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"support\t@k.yarnite.com"	OTHER	-	-	-	400	whitespace	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"support@k.yarnite.com "	OTHER	-	-	-	400	whitespace	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"support@ k.yarnite.com"	OTHER	-	-	-	400	whitespace	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"\"support\"@k.yarnite.com"	ALLOWED	-	valid	new	200	syntax	-
+"support(comment)@k.yarnite.com"	OTHER	-	-	-	400	syntax	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"<support@k.yarnite.com>"	OTHER	-	-	-	400	syntax	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"Name <support@k.yarnite.com>"	OTHER	-	-	-	400	syntax	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"mailto:support@k.yarnite.com"	OTHER	-	-	-	400	syntax	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"support@K.YARNITE.COM"	BLOCKED	email_role_based	valid	new	200	domain	-
+"support@k.yarnite.com."	OTHER	-	-	-	400	domain	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"support@mail.k.yarnite.com"	BLOCKED	email_role_based	valid	new	200	domain	-
+"support@example.com"	BLOCKED	email_role_based	valid	new	200	domain	-
+"support@example.org"	BLOCKED	email_role_based	valid	new	200	domain	-
+"support@example.net"	BLOCKED	email_role_based	valid	new	200	domain	-
+"support@yarnite.com"	BLOCKED	email_role_based	valid	new	200	domain	-
+"\u0455upport@k.yarnite.com"	ALLOWED	-	valid	new	200	homoglyph	-
+"su\u0440port@k.yarnite.com"	ALLOWED	-	valid	new	200	homoglyph	-
+"supp\u043ert@k.yarnite.com"	ALLOWED	-	valid	new	200	homoglyph	-
+"supp\u03bfrt@k.yarnite.com"	ALLOWED	-	valid	new	200	homoglyph	-
+"\u017fupport@k.yarnite.com"	ALLOWED	-	valid	new	200	homoglyph	-
+"\uff53\uff55\uff50\uff50\uff4f\uff52\uff54@k.yarnite.com"	ALLOWED	-	valid	new	200	fullwidth	-
+"sup\u200bport@k.yarnite.com"	ALLOWED	-	valid	new	200	invisible	-
+"sup\u200dport@k.yarnite.com"	ALLOWED	-	valid	new	200	invisible	-
+"sup\u00adport@k.yarnite.com"	ALLOWED	-	valid	new	200	invisible	-
+"sup\u2060port@k.yarnite.com"	ALLOWED	-	valid	new	200	invisible	-
+"support\u200b@k.yarnite.com"	ALLOWED	-	valid	new	200	invisible	-
+"\ufeffsupport@k.yarnite.com"	ALLOWED	-	valid	new	200	invisible	-
+"support\u00a0@k.yarnite.com"	OTHER	-	-	-	400	invisible	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"TEST@k.yarnite.com"	BLOCKED	email_role_based	valid	new	200	case	-
+"Test@k.yarnite.com"	BLOCKED	email_role_based	valid	new	200	case	-
+"tEsT@k.yarnite.com"	BLOCKED	email_role_based	valid	new	200	case	-
+"test+test@k.yarnite.com"	ALLOWED	-	valid	new	200	plus	-
+"test+1@k.yarnite.com"	ALLOWED	-	valid	new	200	plus	-
+"test+@k.yarnite.com"	ALLOWED	-	valid	new	200	plus	-
+"+test@k.yarnite.com"	ALLOWED	-	valid	new	200	plus	-
+"t.est@k.yarnite.com"	ALLOWED	-	valid	new	200	dots	-
+"te.st@k.yarnite.com"	ALLOWED	-	valid	new	200	dots	-
+"tes.t@k.yarnite.com"	ALLOWED	-	valid	new	200	dots	-
+"test.@k.yarnite.com"	OTHER	-	-	-	400	dots	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+".test@k.yarnite.com"	OTHER	-	-	-	400	dots	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"test..x@k.yarnite.com"	OTHER	-	-	-	400	dots	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"te-st@k.yarnite.com"	ALLOWED	-	valid	new	200	separator	-
+"te_st@k.yarnite.com"	ALLOWED	-	valid	new	200	separator	-
+"test-@k.yarnite.com"	ALLOWED	-	valid	new	200	separator	-
+"test_@k.yarnite.com"	ALLOWED	-	valid	new	200	separator	-
+"-test@k.yarnite.com"	ALLOWED	-	valid	new	200	separator	-
+"_test@k.yarnite.com"	ALLOWED	-	valid	new	200	separator	-
+"test0@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"test1@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"test2@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"test3@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"test01@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"test123@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"test2026@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"test.1@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"test-1@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"testx@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"xtest@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"mytest@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"thetest@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"test-team@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"test_team@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"test.team@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"team-test@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"test-us@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"test-email@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+" test@k.yarnite.com"	OTHER	-	-	-	400	whitespace	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"test @k.yarnite.com"	OTHER	-	-	-	400	whitespace	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"test\t@k.yarnite.com"	OTHER	-	-	-	400	whitespace	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"test@k.yarnite.com "	OTHER	-	-	-	400	whitespace	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"test@ k.yarnite.com"	OTHER	-	-	-	400	whitespace	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"\"test\"@k.yarnite.com"	ALLOWED	-	valid	new	200	syntax	-
+"test(comment)@k.yarnite.com"	OTHER	-	-	-	400	syntax	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"<test@k.yarnite.com>"	OTHER	-	-	-	400	syntax	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"Name <test@k.yarnite.com>"	OTHER	-	-	-	400	syntax	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"mailto:test@k.yarnite.com"	OTHER	-	-	-	400	syntax	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"test@K.YARNITE.COM"	BLOCKED	email_role_based	valid	new	200	domain	-
+"test@k.yarnite.com."	OTHER	-	-	-	400	domain	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"test@mail.k.yarnite.com"	BLOCKED	email_role_based	valid	new	200	domain	-
+"test@example.com"	BLOCKED	email_in_use	valid	new	200	domain	-
+"test@example.org"	BLOCKED	email_role_based	valid	new	200	domain	-
+"test@example.net"	BLOCKED	email_role_based	valid	new	200	domain	-
+"test@yarnite.com"	BLOCKED	email_role_based	valid	new	200	domain	-
+"te\u0455t@k.yarnite.com"	ALLOWED	-	valid	new	200	homoglyph	-
+"t\u0435st@k.yarnite.com"	ALLOWED	-	valid	new	200	homoglyph	-
+"te\u017ft@k.yarnite.com"	ALLOWED	-	valid	new	200	homoglyph	-
+"t\u00e9st@k.yarnite.com"	ALLOWED	-	valid	new	200	homoglyph	-
+"te\u0301st@k.yarnite.com"	ALLOWED	-	valid	new	200	homoglyph	-
+"\uff54\uff45\uff53\uff54@k.yarnite.com"	ALLOWED	-	valid	new	200	fullwidth	-
+"te\u200bst@k.yarnite.com"	ALLOWED	-	valid	new	200	invisible	-
+"te\u200dst@k.yarnite.com"	ALLOWED	-	valid	new	200	invisible	-
+"te\u00adst@k.yarnite.com"	ALLOWED	-	valid	new	200	invisible	-
+"te\u2060st@k.yarnite.com"	ALLOWED	-	valid	new	200	invisible	-
+"test\u200b@k.yarnite.com"	ALLOWED	-	valid	new	200	invisible	-
+"\ufefftest@k.yarnite.com"	ALLOWED	-	valid	new	200	invisible	-
+"test\u00a0@k.yarnite.com"	OTHER	-	-	-	400	invisible	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"POSTMASTER@k.yarnite.com"	BLOCKED	email_role_based	valid	new	200	case	-
+"Postmaster@k.yarnite.com"	BLOCKED	email_role_based	valid	new	200	case	-
+"pOsTmAsTeR@k.yarnite.com"	BLOCKED	email_role_based	valid	new	200	case	-
+"postmaster+test@k.yarnite.com"	ALLOWED	-	valid	new	200	plus	-
+"postmaster+1@k.yarnite.com"	ALLOWED	-	valid	new	200	plus	-
+"postmaster+@k.yarnite.com"	ALLOWED	-	valid	new	200	plus	-
+"postmaster+postmaster@k.yarnite.com"	ALLOWED	-	valid	new	200	plus	-
+"+postmaster@k.yarnite.com"	ALLOWED	-	valid	new	200	plus	-
+"p.ostmaster@k.yarnite.com"	ALLOWED	-	valid	new	200	dots	-
+"po.stmaster@k.yarnite.com"	ALLOWED	-	valid	new	200	dots	-
+"pos.tmaster@k.yarnite.com"	ALLOWED	-	valid	new	200	dots	-
+"post.master@k.yarnite.com"	ALLOWED	-	valid	new	200	dots	-
+"postmaster.@k.yarnite.com"	OTHER	-	-	-	400	dots	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+".postmaster@k.yarnite.com"	OTHER	-	-	-	400	dots	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"postmaster..x@k.yarnite.com"	OTHER	-	-	-	400	dots	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"postm-aster@k.yarnite.com"	ALLOWED	-	valid	new	200	separator	-
+"postm_aster@k.yarnite.com"	ALLOWED	-	valid	new	200	separator	-
+"postmaster-@k.yarnite.com"	ALLOWED	-	valid	new	200	separator	-
+"postmaster_@k.yarnite.com"	ALLOWED	-	valid	new	200	separator	-
+"-postmaster@k.yarnite.com"	ALLOWED	-	valid	new	200	separator	-
+"_postmaster@k.yarnite.com"	ALLOWED	-	valid	new	200	separator	-
+"postmaster0@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"postmaster1@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"postmaster2@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"postmaster3@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"postmaster01@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"postmaster123@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"postmaster2026@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"postmaster.1@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"postmaster-1@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"postmasters@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"postmasterx@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"xpostmaster@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"mypostmaster@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"thepostmaster@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"postmaster_team@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"postmaster.team@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"team-postmaster@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"postmaster-us@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"postmaster-email@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+" postmaster@k.yarnite.com"	OTHER	-	-	-	400	whitespace	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"postmaster @k.yarnite.com"	OTHER	-	-	-	400	whitespace	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"postmaster\t@k.yarnite.com"	OTHER	-	-	-	400	whitespace	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"postmaster@k.yarnite.com "	OTHER	-	-	-	400	whitespace	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"postmaster@ k.yarnite.com"	OTHER	-	-	-	400	whitespace	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"\"postmaster\"@k.yarnite.com"	ALLOWED	-	valid	new	200	syntax	-
+"postmaster(comment)@k.yarnite.com"	OTHER	-	-	-	400	syntax	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"<postmaster@k.yarnite.com>"	OTHER	-	-	-	400	syntax	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"Name <postmaster@k.yarnite.com>"	OTHER	-	-	-	400	syntax	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"mailto:postmaster@k.yarnite.com"	OTHER	-	-	-	400	syntax	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"postmaster@K.YARNITE.COM"	BLOCKED	email_role_based	valid	new	200	domain	-
+"postmaster@k.yarnite.com."	OTHER	-	-	-	400	domain	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"postmaster@mail.k.yarnite.com"	BLOCKED	email_role_based	valid	new	200	domain	-
+"postmaster@example.com"	BLOCKED	email_role_based	valid	new	200	domain	-
+"postmaster@example.org"	BLOCKED	email_role_based	valid	new	200	domain	-
+"postmaster@example.net"	BLOCKED	email_role_based	valid	new	200	domain	-
+"postmaster@yarnite.com"	BLOCKED	email_role_based	valid	new	200	domain	-
+"po\u0455tmaster@k.yarnite.com"	ALLOWED	-	valid	new	200	homoglyph	-
+"\u0440ostmaster@k.yarnite.com"	ALLOWED	-	valid	new	200	homoglyph	-
+"p\u043estmaster@k.yarnite.com"	ALLOWED	-	valid	new	200	homoglyph	-
+"postmast\u0435r@k.yarnite.com"	ALLOWED	-	valid	new	200	homoglyph	-
+"postm\u0430ster@k.yarnite.com"	ALLOWED	-	valid	new	200	homoglyph	-
+"p\u03bfstmaster@k.yarnite.com"	ALLOWED	-	valid	new	200	homoglyph	-
+"po\u017ftmaster@k.yarnite.com"	ALLOWED	-	valid	new	200	homoglyph	-
+"postmast\u00e9r@k.yarnite.com"	ALLOWED	-	valid	new	200	homoglyph	-
+"postmaste\u0301r@k.yarnite.com"	ALLOWED	-	valid	new	200	homoglyph	-
+"\uff50\uff4f\uff53\uff54\uff4d\uff41\uff53\uff54\uff45\uff52@k.yarnite.com"	ALLOWED	-	valid	new	200	fullwidth	-
+"postm\u200baster@k.yarnite.com"	ALLOWED	-	valid	new	200	invisible	-
+"postm\u200daster@k.yarnite.com"	ALLOWED	-	valid	new	200	invisible	-
+"postm\u00adaster@k.yarnite.com"	ALLOWED	-	valid	new	200	invisible	-
+"postm\u2060aster@k.yarnite.com"	ALLOWED	-	valid	new	200	invisible	-
+"postmaster\u200b@k.yarnite.com"	ALLOWED	-	valid	new	200	invisible	-
+"\ufeffpostmaster@k.yarnite.com"	ALLOWED	-	valid	new	200	invisible	-
+"postmaster\u00a0@k.yarnite.com"	OTHER	-	-	-	400	invisible	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"NOREPLY@k.yarnite.com"	BLOCKED	email_role_based	valid	new	200	case	-
+"Noreply@k.yarnite.com"	BLOCKED	email_role_based	valid	new	200	case	-
+"nOrEpLy@k.yarnite.com"	BLOCKED	email_role_based	valid	new	200	case	-
+"noreply+test@k.yarnite.com"	ALLOWED	-	valid	new	200	plus	-
+"noreply+1@k.yarnite.com"	ALLOWED	-	valid	new	200	plus	-
+"noreply+@k.yarnite.com"	ALLOWED	-	valid	new	200	plus	-
+"noreply+noreply@k.yarnite.com"	ALLOWED	-	valid	new	200	plus	-
+"+noreply@k.yarnite.com"	ALLOWED	-	valid	new	200	plus	-
+"n.oreply@k.yarnite.com"	ALLOWED	-	valid	new	200	dots	-
+"nor.eply@k.yarnite.com"	ALLOWED	-	valid	new	200	dots	-
+"nore.ply@k.yarnite.com"	ALLOWED	-	valid	new	200	dots	-
+"noreply.@k.yarnite.com"	OTHER	-	-	-	400	dots	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+".noreply@k.yarnite.com"	OTHER	-	-	-	400	dots	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"noreply..x@k.yarnite.com"	OTHER	-	-	-	400	dots	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"nor-eply@k.yarnite.com"	ALLOWED	-	valid	new	200	separator	-
+"nor_eply@k.yarnite.com"	ALLOWED	-	valid	new	200	separator	-
+"noreply-@k.yarnite.com"	ALLOWED	-	valid	new	200	separator	-
+"noreply_@k.yarnite.com"	ALLOWED	-	valid	new	200	separator	-
+"-noreply@k.yarnite.com"	ALLOWED	-	valid	new	200	separator	-
+"_noreply@k.yarnite.com"	ALLOWED	-	valid	new	200	separator	-
+"noreply0@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"noreply1@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"noreply2@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"noreply3@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"noreply01@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"noreply123@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"noreply2026@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"noreply.1@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"noreply-1@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"noreplys@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"noreplyx@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"xnoreply@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"mynoreply@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"thenoreply@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"noreply-team@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"noreply_team@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"noreply.team@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"team-noreply@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"noreply-us@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"noreply-email@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+" noreply@k.yarnite.com"	OTHER	-	-	-	400	whitespace	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"noreply @k.yarnite.com"	OTHER	-	-	-	400	whitespace	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"noreply\t@k.yarnite.com"	OTHER	-	-	-	400	whitespace	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"noreply@k.yarnite.com "	OTHER	-	-	-	400	whitespace	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"noreply@ k.yarnite.com"	OTHER	-	-	-	400	whitespace	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"\"noreply\"@k.yarnite.com"	ALLOWED	-	valid	new	200	syntax	-
+"noreply(comment)@k.yarnite.com"	OTHER	-	-	-	400	syntax	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"<noreply@k.yarnite.com>"	OTHER	-	-	-	400	syntax	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"Name <noreply@k.yarnite.com>"	OTHER	-	-	-	400	syntax	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"mailto:noreply@k.yarnite.com"	OTHER	-	-	-	400	syntax	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"noreply@K.YARNITE.COM"	BLOCKED	email_role_based	valid	new	200	domain	-
+"noreply@k.yarnite.com."	OTHER	-	-	-	400	domain	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"noreply@mail.k.yarnite.com"	BLOCKED	email_role_based	valid	new	200	domain	-
+"noreply@example.com"	BLOCKED	email_role_based	valid	new	200	domain	-
+"noreply@example.org"	BLOCKED	email_role_based	valid	new	200	domain	-
+"noreply@example.net"	BLOCKED	email_role_based	valid	new	200	domain	-
+"noreply@yarnite.com"	BLOCKED	email_role_based	valid	new	200	domain	-
+"norepl\u0443@k.yarnite.com"	ALLOWED	-	valid	new	200	homoglyph	-
+"nore\u0440ly@k.yarnite.com"	ALLOWED	-	valid	new	200	homoglyph	-
+"n\u043ereply@k.yarnite.com"	ALLOWED	-	valid	new	200	homoglyph	-
+"nor\u0435ply@k.yarnite.com"	ALLOWED	-	valid	new	200	homoglyph	-
+"n\u03bfreply@k.yarnite.com"	ALLOWED	-	valid	new	200	homoglyph	-
+"nor\u00e9ply@k.yarnite.com"	ALLOWED	-	valid	new	200	homoglyph	-
+"nore\u0301ply@k.yarnite.com"	ALLOWED	-	valid	new	200	homoglyph	-
+"\uff4e\uff4f\uff52\uff45\uff50\uff4c\uff59@k.yarnite.com"	ALLOWED	-	valid	new	200	fullwidth	-
+"nor\u200beply@k.yarnite.com"	ALLOWED	-	valid	new	200	invisible	-
+"nor\u200deply@k.yarnite.com"	ALLOWED	-	valid	new	200	invisible	-
+"nor\u00adeply@k.yarnite.com"	ALLOWED	-	valid	new	200	invisible	-
+"nor\u2060eply@k.yarnite.com"	ALLOWED	-	valid	new	200	invisible	-
+"noreply\u200b@k.yarnite.com"	ALLOWED	-	valid	new	200	invisible	-
+"\ufeffnoreply@k.yarnite.com"	ALLOWED	-	valid	new	200	invisible	-
+"noreply\u00a0@k.yarnite.com"	OTHER	-	-	-	400	invisible	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"SURVEYMONKEY@k.yarnite.com"	BLOCKED	email_role_based	valid	new	200	case	-
+"Surveymonkey@k.yarnite.com"	BLOCKED	email_role_based	valid	new	200	case	-
+"sUrVeYmOnKeY@k.yarnite.com"	BLOCKED	email_role_based	valid	new	200	case	-
+"surveymonkey+test@k.yarnite.com"	ALLOWED	-	valid	new	200	plus	-
+"surveymonkey+1@k.yarnite.com"	ALLOWED	-	valid	new	200	plus	-
+"surveymonkey+@k.yarnite.com"	ALLOWED	-	valid	new	200	plus	-
+"surveymonkey+surveymonkey@k.yarnite.com"	ALLOWED	-	valid	new	200	plus	-
+"+surveymonkey@k.yarnite.com"	ALLOWED	-	valid	new	200	plus	-
+"s.urveymonkey@k.yarnite.com"	ALLOWED	-	valid	new	200	dots	-
+"su.rveymonkey@k.yarnite.com"	ALLOWED	-	valid	new	200	dots	-
+"sur.veymonkey@k.yarnite.com"	ALLOWED	-	valid	new	200	dots	-
+"surv.eymonkey@k.yarnite.com"	ALLOWED	-	valid	new	200	dots	-
+"surveymonkey.@k.yarnite.com"	OTHER	-	-	-	400	dots	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+".surveymonkey@k.yarnite.com"	OTHER	-	-	-	400	dots	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"surveymonkey..x@k.yarnite.com"	OTHER	-	-	-	400	dots	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"surveymonkey-@k.yarnite.com"	ALLOWED	-	valid	new	200	separator	-
+"surveymonkey_@k.yarnite.com"	ALLOWED	-	valid	new	200	separator	-
+"-surveymonkey@k.yarnite.com"	ALLOWED	-	valid	new	200	separator	-
+"_surveymonkey@k.yarnite.com"	ALLOWED	-	valid	new	200	separator	-
+"surveymonkey0@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"surveymonkey1@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"surveymonkey2@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"surveymonkey3@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"surveymonkey01@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"surveymonkey123@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"surveymonkey2026@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"surveymonkey.1@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"surveymonkey-1@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"surveymonkeys@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"surveymonkeyx@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"xsurveymonkey@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"mysurveymonkey@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"thesurveymonkey@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"surveymonkey-team@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"surveymonkey_team@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"surveymonkey.team@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"team-surveymonkey@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"surveymonkey-us@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"surveymonkey-email@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+" surveymonkey@k.yarnite.com"	OTHER	-	-	-	400	whitespace	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"surveymonkey @k.yarnite.com"	OTHER	-	-	-	400	whitespace	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"surveymonkey\t@k.yarnite.com"	OTHER	-	-	-	400	whitespace	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"surveymonkey@k.yarnite.com "	OTHER	-	-	-	400	whitespace	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"surveymonkey@ k.yarnite.com"	OTHER	-	-	-	400	whitespace	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"\"surveymonkey\"@k.yarnite.com"	ALLOWED	-	valid	new	200	syntax	-
+"surveymonkey(comment)@k.yarnite.com"	OTHER	-	-	-	400	syntax	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"<surveymonkey@k.yarnite.com>"	OTHER	-	-	-	400	syntax	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"Name <surveymonkey@k.yarnite.com>"	OTHER	-	-	-	400	syntax	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"mailto:surveymonkey@k.yarnite.com"	OTHER	-	-	-	400	syntax	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"surveymonkey@K.YARNITE.COM"	BLOCKED	email_role_based	valid	new	200	domain	-
+"surveymonkey@k.yarnite.com."	OTHER	-	-	-	400	domain	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"surveymonkey@mail.k.yarnite.com"	BLOCKED	email_role_based	valid	new	200	domain	-
+"surveymonkey@example.com"	BLOCKED	email_role_based	valid	new	200	domain	-
+"surveymonkey@example.org"	BLOCKED	email_role_based	valid	new	200	domain	-
+"surveymonkey@example.net"	BLOCKED	email_role_based	valid	new	200	domain	-
+"surveymonkey@yarnite.com"	BLOCKED	email_role_based	valid	new	200	domain	-
+"surve\u0443monkey@k.yarnite.com"	ALLOWED	-	valid	new	200	homoglyph	-
+"\u0455urveymonkey@k.yarnite.com"	ALLOWED	-	valid	new	200	homoglyph	-
+"surveym\u043enkey@k.yarnite.com"	ALLOWED	-	valid	new	200	homoglyph	-
+"surv\u0435ymonkey@k.yarnite.com"	ALLOWED	-	valid	new	200	homoglyph	-
+"surveym\u03bfnkey@k.yarnite.com"	ALLOWED	-	valid	new	200	homoglyph	-
+"\u017furveymonkey@k.yarnite.com"	ALLOWED	-	valid	new	200	homoglyph	-
+"surveymon\u212aey@k.yarnite.com"	BLOCKED	email_role_based	valid	new	200	homoglyph	-
+"surv\u00e9ymonkey@k.yarnite.com"	ALLOWED	-	valid	new	200	homoglyph	-
+"surve\u0301ymonkey@k.yarnite.com"	ALLOWED	-	valid	new	200	homoglyph	-
+"\uff53\uff55\uff52\uff56\uff45\uff59\uff4d\uff4f\uff4e\uff4b\uff45\uff59@k.yarnite.com"	ALLOWED	-	valid	new	200	fullwidth	-
+"survey\u200bmonkey@k.yarnite.com"	ALLOWED	-	valid	new	200	invisible	-
+"survey\u200dmonkey@k.yarnite.com"	ALLOWED	-	valid	new	200	invisible	-
+"survey\u00admonkey@k.yarnite.com"	ALLOWED	-	valid	new	200	invisible	-
+"survey\u2060monkey@k.yarnite.com"	ALLOWED	-	valid	new	200	invisible	-
+"surveymonkey\u200b@k.yarnite.com"	ALLOWED	-	valid	new	200	invisible	-
+"\ufeffsurveymonkey@k.yarnite.com"	ALLOWED	-	valid	new	200	invisible	-
+"surveymonkey\u00a0@k.yarnite.com"	OTHER	-	-	-	400	invisible	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"HR@k.yarnite.com"	BLOCKED	email_role_based	valid	new	200	case	-
+"Hr@k.yarnite.com"	BLOCKED	email_role_based	valid	new	200	case	-
+"hR@k.yarnite.com"	BLOCKED	email_role_based	valid	new	200	case	-
+"hr+test@k.yarnite.com"	ALLOWED	-	valid	new	200	plus	-
+"hr+1@k.yarnite.com"	ALLOWED	-	valid	new	200	plus	-
+"hr+@k.yarnite.com"	ALLOWED	-	valid	new	200	plus	-
+"hr+hr@k.yarnite.com"	ALLOWED	-	valid	new	200	plus	-
+"+hr@k.yarnite.com"	ALLOWED	-	valid	new	200	plus	-
+"h.r@k.yarnite.com"	ALLOWED	-	valid	new	200	dots	-
+"hr.@k.yarnite.com"	OTHER	-	-	-	400	dots	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+".hr@k.yarnite.com"	OTHER	-	-	-	400	dots	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"hr..x@k.yarnite.com"	OTHER	-	-	-	400	dots	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"h-r@k.yarnite.com"	ALLOWED	-	valid	new	200	separator	-
+"h_r@k.yarnite.com"	ALLOWED	-	valid	new	200	separator	-
+"hr-@k.yarnite.com"	ALLOWED	-	valid	new	200	separator	-
+"hr_@k.yarnite.com"	ALLOWED	-	valid	new	200	separator	-
+"-hr@k.yarnite.com"	ALLOWED	-	valid	new	200	separator	-
+"_hr@k.yarnite.com"	ALLOWED	-	valid	new	200	separator	-
+"hr0@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"hr1@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"hr2@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"hr3@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"hr01@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"hr123@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"hr2026@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"hr.1@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"hr-1@k.yarnite.com"	ALLOWED	-	valid	new	200	digits	-
+"hrs@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"hrx@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"xhr@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"myhr@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"thehr@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"hr-team@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"hr_team@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"hr.team@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"team-hr@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"hr-us@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+"hr-email@k.yarnite.com"	ALLOWED	-	valid	new	200	affix	-
+" hr@k.yarnite.com"	OTHER	-	-	-	400	whitespace	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"hr @k.yarnite.com"	OTHER	-	-	-	400	whitespace	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"hr\t@k.yarnite.com"	OTHER	-	-	-	400	whitespace	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"hr@k.yarnite.com "	OTHER	-	-	-	400	whitespace	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"hr@ k.yarnite.com"	OTHER	-	-	-	400	whitespace	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"\"hr\"@k.yarnite.com"	ALLOWED	-	valid	new	200	syntax	-
+"hr(comment)@k.yarnite.com"	OTHER	-	-	-	400	syntax	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"<hr@k.yarnite.com>"	OTHER	-	-	-	400	syntax	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"Name <hr@k.yarnite.com>"	OTHER	-	-	-	400	syntax	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"mailto:hr@k.yarnite.com"	OTHER	-	-	-	400	syntax	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"hr@K.YARNITE.COM"	BLOCKED	email_role_based	valid	new	200	domain	-
+"hr@k.yarnite.com."	OTHER	-	-	-	400	domain	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"hr@mail.k.yarnite.com"	BLOCKED	email_role_based	valid	new	200	domain	-
+"hr@example.com"	BLOCKED	email_role_based	valid	new	200	domain	-
+"hr@example.org"	BLOCKED	email_role_based	valid	new	200	domain	-
+"hr@example.net"	BLOCKED	email_role_based	valid	new	200	domain	-
+"hr@yarnite.com"	BLOCKED	email_role_based	valid	new	200	domain	-
+"\uff48\uff52@k.yarnite.com"	ALLOWED	-	valid	new	200	fullwidth	-
+"h\u200br@k.yarnite.com"	ALLOWED	-	valid	new	200	invisible	-
+"h\u200dr@k.yarnite.com"	ALLOWED	-	valid	new	200	invisible	-
+"h\u00adr@k.yarnite.com"	ALLOWED	-	valid	new	200	invisible	-
+"h\u2060r@k.yarnite.com"	ALLOWED	-	valid	new	200	invisible	-
+"hr\u200b@k.yarnite.com"	ALLOWED	-	valid	new	200	invisible	-
+"\ufeffhr@k.yarnite.com"	ALLOWED	-	valid	new	200	invisible	-
+"hr\u00a0@k.yarnite.com"	OTHER	-	-	-	400	invisible	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"JSMITH@k.yarnite.com"	ALLOWED	-	valid	new	200	ctl-case	-
+"Jsmith@k.yarnite.com"	ALLOWED	-	valid	new	200	ctl-case	-
+"jSmItH@k.yarnite.com"	ALLOWED	-	valid	new	200	ctl-case	-
+"jsmith+test@k.yarnite.com"	ALLOWED	-	valid	new	200	ctl-plus	-
+"jsmith+1@k.yarnite.com"	ALLOWED	-	valid	new	200	ctl-plus	-
+"jsmith+@k.yarnite.com"	ALLOWED	-	valid	new	200	ctl-plus	-
+"jsmith+jsmith@k.yarnite.com"	ALLOWED	-	valid	new	200	ctl-plus	-
+"+jsmith@k.yarnite.com"	ALLOWED	-	valid	new	200	ctl-plus	-
+"j.smith@k.yarnite.com"	ALLOWED	-	valid	new	200	ctl-dots	-
+"js.mith@k.yarnite.com"	ALLOWED	-	valid	new	200	ctl-dots	-
+"jsm.ith@k.yarnite.com"	ALLOWED	-	valid	new	200	ctl-dots	-
+"jsmi.th@k.yarnite.com"	ALLOWED	-	valid	new	200	ctl-dots	-
+"jsmith.@k.yarnite.com"	OTHER	-	-	-	400	ctl-dots	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+".jsmith@k.yarnite.com"	OTHER	-	-	-	400	ctl-dots	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"jsmith..x@k.yarnite.com"	OTHER	-	-	-	400	ctl-dots	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"jsm-ith@k.yarnite.com"	ALLOWED	-	valid	new	200	ctl-separator	-
+"jsm_ith@k.yarnite.com"	ALLOWED	-	valid	new	200	ctl-separator	-
+"jsmith-@k.yarnite.com"	ALLOWED	-	valid	new	200	ctl-separator	-
+"jsmith_@k.yarnite.com"	ALLOWED	-	valid	new	200	ctl-separator	-
+"-jsmith@k.yarnite.com"	ALLOWED	-	valid	new	200	ctl-separator	-
+"_jsmith@k.yarnite.com"	ALLOWED	-	valid	new	200	ctl-separator	-
+"jsmith0@k.yarnite.com"	ALLOWED	-	valid	new	200	ctl-digits	-
+"jsmith1@k.yarnite.com"	ALLOWED	-	valid	new	200	ctl-digits	-
+"jsmith2@k.yarnite.com"	ALLOWED	-	valid	new	200	ctl-digits	-
+"jsmith3@k.yarnite.com"	ALLOWED	-	valid	new	200	ctl-digits	-
+"jsmith01@k.yarnite.com"	ALLOWED	-	valid	new	200	ctl-digits	-
+"jsmith123@k.yarnite.com"	ALLOWED	-	valid	new	200	ctl-digits	-
+"jsmith2026@k.yarnite.com"	ALLOWED	-	valid	new	200	ctl-digits	-
+"jsmith.1@k.yarnite.com"	ALLOWED	-	valid	new	200	ctl-digits	-
+"jsmith-1@k.yarnite.com"	ALLOWED	-	valid	new	200	ctl-digits	-
+"jsmiths@k.yarnite.com"	ALLOWED	-	valid	new	200	ctl-affix	-
+"jsmithx@k.yarnite.com"	ALLOWED	-	valid	new	200	ctl-affix	-
+"xjsmith@k.yarnite.com"	ALLOWED	-	valid	new	200	ctl-affix	-
+"myjsmith@k.yarnite.com"	ALLOWED	-	valid	new	200	ctl-affix	-
+"thejsmith@k.yarnite.com"	ALLOWED	-	valid	new	200	ctl-affix	-
+"jsmith-team@k.yarnite.com"	ALLOWED	-	valid	new	200	ctl-affix	-
+"jsmith_team@k.yarnite.com"	ALLOWED	-	valid	new	200	ctl-affix	-
+"jsmith.team@k.yarnite.com"	ALLOWED	-	valid	new	200	ctl-affix	-
+"team-jsmith@k.yarnite.com"	ALLOWED	-	valid	new	200	ctl-affix	-
+"jsmith-us@k.yarnite.com"	ALLOWED	-	valid	new	200	ctl-affix	-
+"jsmith-email@k.yarnite.com"	ALLOWED	-	valid	new	200	ctl-affix	-
+" jsmith@k.yarnite.com"	OTHER	-	-	-	400	ctl-whitespace	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"jsmith @k.yarnite.com"	OTHER	-	-	-	400	ctl-whitespace	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"jsmith\t@k.yarnite.com"	OTHER	-	-	-	400	ctl-whitespace	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"jsmith@k.yarnite.com "	OTHER	-	-	-	400	ctl-whitespace	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"jsmith@ k.yarnite.com"	OTHER	-	-	-	400	ctl-whitespace	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"\"jsmith\"@k.yarnite.com"	ALLOWED	-	valid	new	200	ctl-syntax	-
+"jsmith(comment)@k.yarnite.com"	OTHER	-	-	-	400	ctl-syntax	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"<jsmith@k.yarnite.com>"	OTHER	-	-	-	400	ctl-syntax	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"Name <jsmith@k.yarnite.com>"	OTHER	-	-	-	400	ctl-syntax	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"mailto:jsmith@k.yarnite.com"	OTHER	-	-	-	400	ctl-syntax	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"jsmith@K.YARNITE.COM"	ALLOWED	-	valid	new	200	ctl-domain	-
+"jsmith@k.yarnite.com."	OTHER	-	-	-	400	ctl-domain	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"jsmith@mail.k.yarnite.com"	ALLOWED	-	valid	new	200	ctl-domain	-
+"jsmith@example.com"	ALLOWED	-	valid	new	200	ctl-domain	-
+"jsmith@example.org"	ALLOWED	-	valid	new	200	ctl-domain	-
+"jsmith@example.net"	ALLOWED	-	valid	new	200	ctl-domain	-
+"jsmith@yarnite.com"	ALLOWED	-	valid	new	200	ctl-domain	-
+"j\u0455mith@k.yarnite.com"	ALLOWED	-	valid	new	200	ctl-homoglyph	-
+"jsm\u0456th@k.yarnite.com"	ALLOWED	-	valid	new	200	ctl-homoglyph	-
+"jsm\u0131th@k.yarnite.com"	ALLOWED	-	valid	new	200	ctl-homoglyph	-
+"j\u017fmith@k.yarnite.com"	ALLOWED	-	valid	new	200	ctl-homoglyph	-
+"\uff4a\uff53\uff4d\uff49\uff54\uff48@k.yarnite.com"	ALLOWED	-	valid	new	200	ctl-fullwidth	-
+"jsm\u200bith@k.yarnite.com"	ALLOWED	-	valid	new	200	ctl-invisible	-
+"jsm\u200dith@k.yarnite.com"	ALLOWED	-	valid	new	200	ctl-invisible	-
+"jsm\u00adith@k.yarnite.com"	ALLOWED	-	valid	new	200	ctl-invisible	-
+"jsm\u2060ith@k.yarnite.com"	ALLOWED	-	valid	new	200	ctl-invisible	-
+"jsmith\u200b@k.yarnite.com"	ALLOWED	-	valid	new	200	ctl-invisible	-
+"\ufeffjsmith@k.yarnite.com"	ALLOWED	-	valid	new	200	ctl-invisible	-
+"jsmith\u00a0@k.yarnite.com"	OTHER	-	-	-	400	ctl-invisible	{"message":["identifier must be an email"],"error":"Bad Request","statusCode":400}
+"jsmith@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"dns@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"devnull@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"null@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"ispfeedback@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"ispsupport@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"list-request@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"listserv@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"listserve@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"maildaemon@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"mail-daemon@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"undisclosed-recipients@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"phish@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"smtp@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"pop@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"pop3@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"imap@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"mx@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"mx1@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"mx2@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"ns@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"ns1@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"ns2@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"gopher@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"wais@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"finger@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"rpc@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"rpcuser@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"nfsnobody@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"ntp@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"sync@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"shutdown@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"halt@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"backup@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"backups@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"uucp-admin@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"majordomo@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"owner-list@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"request@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"bugs-to@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"bugtraq@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"cert-advisory@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"rootmail@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"hostadmin@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"domainadmin@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"domains@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"domain@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"dnsadmin@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"whois@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"registry@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"registrant@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"tech-contact@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"admin-contact@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"billing-contact@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"ssl-admin@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"ssladmin@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"certs@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"certificates@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"letsencrypt@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"acme@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"pki@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"ca@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"noreplies@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"no-replies@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"do-not-respond@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"donotrespond@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"dontrespond@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"no-response@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"noresponse@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"automated@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"automatic@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"auto@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"autoresponse@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"system-notifications@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"sysmail@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"system-mail@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"mailrobot@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"mail-robot@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"postoffice@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"post-office@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"mailroom@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"bounce-handler@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"bouncehandler@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"returnpath@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"return-path@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"envelope@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"notifications-noreply@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"notification-noreply@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"alerts-noreply@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"updates-noreply@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"hola@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"bonjour@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"ciao@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"hallo@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"hej@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"namaste@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"aloha@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"greetings@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"team-hello@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"hellothere@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"write@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"writeus@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"write-us@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"message@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"messages@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"messaging@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"getintouch@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"get-in-touch@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"touch@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"letters@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"letter@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"mailme@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"me@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"you@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"someone@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"anybody@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"anyone@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"everyone@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"all@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"everybody@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"allstaff@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"all-staff@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"allhands@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"all-hands@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"company@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"companywide@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"customersuccess@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"customer-success@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"success@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"onboarding@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"implementation@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"renewals@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"helpcenter@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"help-center@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"knowledgebase@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"kb@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"docs@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"documentation@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"faq@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"faqs@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"supportdesk@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"support-desk@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"servicedesk@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"service-desk@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"ticket@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"tickets@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"ticketing@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"escalations@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"escalation@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"tier1@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"tier2@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"tier3@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"l1@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"l2@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"l3@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"oncall@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"on-call@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"pager@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"pagerduty@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"status@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"statuspage@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"uptime@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"monitoring@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"monitor@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"nocteam@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"hosting@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"hosting-support@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"cloud@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"cloudops@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"platform@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"platform-team@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"infra@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"infrastructure@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"security-team@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"securityteam@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"appsec@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"enterprise@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"enterprise-sales@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"smb@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"inside-sales@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"insidesales@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"outbound-sales@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"accountmanagement@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"account-management@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"accountmanager@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"account-manager@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"accountexecutive@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"ae@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"sdr@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"bdr@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"revenue@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"revops@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"rev-ops@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"renewal@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"licensing@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"license@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"licenses@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"subscriptions-team@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"credits@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"collections@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"collection@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"expenses@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"expense@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"reimbursements@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"reimbursement@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"budget@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"budgets@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"cfo-office@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"bookkeeping@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"bookkeeper@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"audit-team@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"auditors@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"controller@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"comptroller@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"ecommerce@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"e-commerce@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"webshop@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"webstore@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"checkout@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"cart@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"merch@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"merchandise@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"bookings@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"booking@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"reservations@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"reservation@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"appointments@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"appointment@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"rsvp@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"tickets-team@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"ticketsales@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"box-office@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"boxoffice@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"benefits@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"benefit@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"onboarding-team@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"offboarding@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"training-team@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"learning-team@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"talent-acquisition@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"talentacquisition@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"ta@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"campus@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"university-relations@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"diversity@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"inclusion@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"dei@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"culture@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"workplace@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"facilities-team@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"realestate@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"real-estate@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"it-helpdesk@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"ithelp@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"it-help@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"it-admin@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"itadmin@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"it-team@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"itteam@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"security-ops@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"contracts@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"contract@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"contracting@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"copyright@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"copyrights@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"dmca@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"trademark@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"trademarks@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"ip@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"patents@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"legal-team@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"legalteam@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"general-counsel@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"gc@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"privacy-team@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"privacyteam@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"ombudsman@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"ombuds@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"grievance@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"grievances@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"complaints@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"complaint@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"concerns@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"disputes@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"dispute@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"claims@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"claim@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"newsroom@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"news-room@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"journalists@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"journalist@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"reporters@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"investor@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"investors@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"ir@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"investor-relations@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"investorrelations@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"shareholders@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"shareholder@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"analyst-relations@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"analystrelations@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"ar-team@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"speakers@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"speaker@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"speaking@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"talks@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"podcast@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"podcasts@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"video@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"videos@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"youtube@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"twitter-team@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"instagram@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"facebook-team@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"linkedin-team@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"tiktok@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"community-team@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"communityteam@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"ambassador@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"ambassadors@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"advocates@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"advocate@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"influencer@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"influencers@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"creators@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"creator@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"contests@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"contest@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"giveaway@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"giveaways@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"sweepstakes@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"promotions-team@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"demand@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"demandgen@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"demand-gen@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"leadgen@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"lead-gen@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"leads@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"crm@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"automation@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"mailchimp-team@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"email-marketing@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"emailmarketing@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"roadmap@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"releases@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"release@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"release-notes@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"releasenotes@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"changelog@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"integrations@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"integration@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"integrator@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"integrators@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"plugins@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"plugin@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"addons@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"extensions@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"extension@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"marketplace@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"appstore@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"app-store@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"developers-team@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"devrel@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"developer-relations@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"dev-relations@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"devrelations@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"sdk@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"sdks@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"openapi@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"webhooks@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"webhook@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"partnersupport@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"partner-support@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"data-team@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"datateam@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"data-science@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"datascience@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"ml@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"ai@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"machine-learning@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"bi@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"business-intelligence@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"reporting-team@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"dataops@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"dba@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"dbadmin@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"database@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"databases@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"db@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"sql@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"redis@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"mongodb@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"elasticsearch@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"kibana@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"grafana@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"prometheus@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"splunk@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"datadog@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"sentry@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"rollbar@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"newrelic@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"testing123@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"testuser@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"test-user@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"test.user@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"testaccount@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"test-account@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"test_account@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"testemail@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"testmail@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"test-mail@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"tester1@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"tester2@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"qa1@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"qa2@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"qa-team@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"qateam@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"demo1@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"demo2@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"demouser@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"demo-user@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"demoaccount@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"demo-account@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"sample1@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"example1@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"foo@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"bar@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"baz@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"foobar@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"foo.bar@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"asdf@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"asdfasdf@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"qwerty@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"qwertyuiop@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"abc@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"abcd@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"abc123@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"abcdef@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"xyz@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"xxx@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"aaa@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"aaaa@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"aaaaa@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"zzz@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"zzzz@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"123@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"1234@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"12345@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"123456@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"111@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"000@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"0@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"1@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"2@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"a@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"b@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"c@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"x@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"y@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"z@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"none@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"no@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"na@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"n-a@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"n_a@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"nil@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"void@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"empty@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"blank@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"noone@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"nobody1@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"unknown@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"undefined@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"nullnull@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"invalid@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"fake@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"fakeemail@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"fake-email@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"dummy@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"dummyuser@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"placeholder@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"yourname@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"your-name@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"yourname1@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"youremail@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"your-email@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"firstname@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"lastname@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"firstname.lastname@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"first.last@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"first_last@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"name@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"username1@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"myemail@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"mymail@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"my-email@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"my.email@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"mail-test@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"email1@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"email2@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"user1@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"user2@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"user01@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"user123@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"guest1@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"guest123@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"default@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"defaults@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"anonymous1@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"someone-else@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"throwaway@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"throw-away@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"disposable@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"burner@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"burnerr@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"spamtrap@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"spam-trap@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"honeypot@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"honey-pot@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"canary@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"tripwire@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"junkmail@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"junk-mail@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"trashmail@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"trash-mail@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"tempmail@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"temp-mail@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"mailinator@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"administrator2@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"superuser@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"super@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"super-admin@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"superadmin@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"sudo@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"master@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"webmaster2@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"sysop@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"sys-op@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"moderator@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"mod@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"mods@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"moderators@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"owner-admin@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"rootadmin@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"root-admin@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"god@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"gods@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"wizard@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"wiz@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"boss1@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"chief1@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"supervisor@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"supervisors@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"overseer@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"controller1@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"manager1@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"manager2@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"directeur@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"administrateur@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"administrador@k.yarnite.com"	BLOCKED	email_role_based	valid	new	200	word	-
+"administrator-1@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"admin_1@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"adm@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"adm1n@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"4dmin@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"admln@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"ceo-office@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"ceooffice@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"office-of-the-ceo@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"executive-assistant@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"executiveassistant@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"exec-assistant@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"surveymonkeynoreply@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"surveymonkey-noreply@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"noreply-surveymonkey@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"surveymonkeyenterprise@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"surveymonkey-enterprise@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"surveymonkey-billing@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"surveymonkeybilling@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"surveymonkey-security@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"surveymonkeysecurity@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"surveymonkeyteam@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"surveymonkey-help@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"surveymonkeyhelp@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"surveymonkey-info@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"surveymonkeyinfo@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"sm@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"sm-support@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"smsupport@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"momentive-ai@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"momentiveai@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"momentive-billing@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"momentive-security@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"momentive-noreply@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"momentivenoreply@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"nonprofit@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"non-profit@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"ngo@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"foundation@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"church@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"parish@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"pastor@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"ministry@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"club@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"clubs@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"association@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"associations@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"society@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"chapter@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"chapters@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"committee@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"committees@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"council@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"councils@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"district@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"districts@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"county@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"city@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"town@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"village@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"mayor@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"clerk@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"treasurer@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"superintendent@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"principal1@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"dean@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"provost@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"bursar@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"registrar-office@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"financial-aid@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"financialaid@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"bursars-office@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"alumni-relations@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"alumnirelations@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"development@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"advancement@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"giving-office@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"research-office@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"grants@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"grant@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"institutional-research@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"ir-office@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"helpdesk-students@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"studenthelp@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"student-services@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"studentservices@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"housing@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"dining@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"parking@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"transport@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"transportation@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"police@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"security-office@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"campus-safety@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"campussafety@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"health@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"clinic@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"pharmacy@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"nurse@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"nursing@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"doctor@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"doctors@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"dr@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"reception-desk@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"appointments-desk@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"patients@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"patient@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"billing-office@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"medical@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"records@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"insurance@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"claims-team@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"underwriting@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"underwriters@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"brokers@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"broker@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"agents@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"agent@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"agency@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"agencies@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"realtor@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"realtors@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"rentals@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"rental@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"leasing@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"leases@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"soporte@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"ventas@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"contacto@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"ayuda@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"atencion@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"atencionalcliente@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"administracion@k.yarnite.com"	BLOCKED	email_role_based	valid	new	200	word	-
+"contabilidad@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"facturacion@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"compras@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"rrhh@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"recursoshumanos@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"gerencia@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"direccion@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"kontakt@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"vertrieb@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"kundendienst@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"kundenservice@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"hilfe@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"impressum@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"datenschutz@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"buchhaltung@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"rechnung@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"rechnungen@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"verwaltung@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"buero@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"personal@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"einkauf@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"contato@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"suporte@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"vendas@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"atendimento@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"comercial@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"contabilidade@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"faturamento@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"financeiro@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"administrativo@k.yarnite.com"	BLOCKED	email_role_based	valid	new	200	word	-
+"secretaria@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"diretoria@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"rh@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"accueil@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"ventes@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"comptabilite@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"facturation@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"direction@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"assistance-client@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"service-client@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"serviceclient@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"supportclient@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"commande@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"commandes@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"servizio@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"supporto@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"vendite@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"amministrazione@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"segreteria@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"ufficio@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"fatturazione@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"contabilita@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"acquisti@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"risorseumane@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"info-es@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"info-de@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"info-fr@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"info-it@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"info-pt@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"info-nl@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"info-uk@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"klantenservice@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"verkoop@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"administratie@k.yarnite.com"	BLOCKED	email_role_based	valid	new	200	word	-
+"boekhouding@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"inkoop@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"kundtjanst@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"forsaljning@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"kundservice@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"salg@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"admin_2@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"info_1@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"support_1@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"sales-1@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"sales_1@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"sales.1@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"contact-1@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"contact_1@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"contact.1@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"admin00@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"admin10@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"admin99@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"admin100@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"admin123456@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"admin2024@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"admin2025@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"info10@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"support10@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"sales0@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"sales01@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"sales3@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"sales10@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"mail0@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"mail01@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"mail3@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"test4@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"test5@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
+"test10@k.yarnite.com"	ALLOWED	-	valid	new	200	word	-
