@@ -7,7 +7,7 @@
 
 DUMP METADATA
 ═════════════════════════════════════════════════════════════════════════════════
-  Generated at   : 2026-12-18T08:55:20-05:00
+  Generated at   : 2026-12-18T09:24:21-05:00
   Generator      : export.sh
   Host           : fedora
   User           : kushal
@@ -17,12 +17,12 @@ REPOSITORY METADATA
 ═════════════════════════════════════════════════════════════════════════════════
   Repository root: /home/kushal/src/ts/kphoto
   Branch         : main
-  Commit (full)  : 7da1b758155d96e4935f15a1700fccefd9aa0894
-  Commit (short) : 7da1b75
-  Commit date    : 2026-12-18 08:54:31 -0500
+  Commit (full)  : af7bfe8078b0d9162eed3baf15d1f920ad4c2968
+  Commit (short) : af7bfe8
+  Commit date    : 2026-12-18 09:22:44 -0500
   Commit message : run scripts
   Remote origin  : git@github.com:kphoto/kphoto.github.io.git
-  Files included : 535
+  Files included : 537
   Excluded path  : docs/llm/
   Excluded files : yarn.lock, .pnp.cjs, .pnp.loader.mjs
 
@@ -430,7 +430,7 @@ FOOTER
 mv -f "$TMP_FILE" "$OUTPUT_FILE"
 
 ################################################################################
-# FILE TREE  (all 535 included files)
+# FILE TREE  (all 537 included files)
 ################################################################################
 .
 .
@@ -540,7 +540,10 @@ mv -f "$TMP_FILE" "$OUTPUT_FILE"
 │   │   ├── 0039-yarn-without-bundled-corepack.md
 │   │   ├── 0040-playwright-image-pinned-by-digest.md
 │   │   ├── 0041-node-version-file.md
-│   │   └── 0042-optional-handwriting-font.md
+│   │   ├── 0042-optional-handwriting-font.md
+│   │   ├── 0043-typescript-7-1-compiler-and-retired-preview-gate.md
+│   │   ├── 0044-lint-keeps-the-typescript-6-facade.md
+│   │   └── 0045-exact-version-quarantine-preapprovals.md
 │   ├── architecture.md
 │   ├── content-authoring.md
 │   ├── i18n.md
@@ -853,7 +856,6 @@ mv -f "$TMP_FILE" "$OUTPUT_FILE"
 │   ├── test-e2e-container.sh
 │   ├── test-e2e.sh
 │   ├── test-unit.sh
-│   ├── typecheck-next.sh
 │   ├── typecheck.sh
 │   ├── wav2flac.sh
 │   └── wav2opus.sh
@@ -1008,15 +1010,15 @@ mv -f "$TMP_FILE" "$OUTPUT_FILE"
   File name:             CHANGELOG.md
   Relative path:         CHANGELOG.md
   Absolute path:         /home/kushal/src/ts/kphoto/CHANGELOG.md
-  Size:                  18.2 KiB (18689 bytes)
-  Last modified:         2026-11-17 10:26:19.000000000 -0500
+  Size:                  19.2 KiB (19706 bytes)
+  Last modified:         2026-12-18 09:13:57.000000000 -0500
   Permissions:           -rw-r--r--
   Owner:                 kushal:kushal
-  Inode:                 87354270
+  Inode:                 107538719
   Hard links:            1
   MIME type:             text/html
-  SHA-256:               09f5870af96dc7c82c105e0e6069539014a7b822aaf5f4c4450a277ee8adabec
-  Last git commit:       ae7a357 2026-11-17 10:29:12 -0500 add claude response
+  SHA-256:               41821e91481a2871a4dd6a4a1ae7eca3cb278d5006080775c34963ab174a9b39
+  Last git commit:       700ff61 2026-12-18 09:22:31 -0500 add claude response
 
 --- CONTENT ---
 # Changelog
@@ -1105,6 +1107,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Toolchain moved to the latest stable releases:
+  - TypeScript 7.1.2 is the compiler (`typescript-native`); the 7.1
+    preview gate, `typescript-native-next`, `yarn typecheck:next` and
+    `scripts/typecheck-next.sh` are removed and `check.sh` has eight steps
+    (ADR 0043, amending ADRs 0031 and 0032);
+  - Vite 8.4.4, Vitest and @vitest/coverage-v8 5.1.2, ESLint 10.17.0,
+    typescript-eslint 8.76.0, eslint-config-prettier 10.2.0, Prettier
+    3.10.3, @types/node 26.6.12, Playwright 1.66.1 (image
+    `v1.66.1-noble`, new digest), Yarn 4.19.0, corepack 0.37.0;
+    `yarn.lock` regenerated, so transitive dependencies are current too.
+- `.yarnrc.yml` preapproves TypeScript 7.1.2 and Playwright 1.66.1 by exact
+  version so they install inside the 72-hour gate; `src/versionSync.test.ts`
+  rejects stale or open-ended entries (ADR 0045, amending ADR 0014).
+- typescript-eslint's experimental TypeScript 7.1 lint backend was
+  evaluated and not adopted; the `@typescript/typescript6` facade stays
+  (ADR 0044).
 - Dependencies: Vite 8.3.8, Vitest and @vitest/coverage-v8 5.1.0, ESLint
   10.15.0, typescript-eslint 8.72.2, Prettier 3.10.1, @types/node 26.6.6.
   Playwright 1.65.1, with the `v1.65.1-noble` image pinned by digest in
@@ -1369,15 +1387,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   File name:             check.sh
   Relative path:         check.sh
   Absolute path:         /home/kushal/src/ts/kphoto/check.sh
-  Size:                  1.1 KiB (1226 bytes)
-  Last modified:         2026-10-09 09:26:45.000000000 -0400
+  Size:                  1.1 KiB (1155 bytes)
+  Last modified:         2026-12-18 09:05:01.000000000 -0500
   Permissions:           -rwxr-xr-x
   Owner:                 kushal:kushal
-  Inode:                 65597816
+  Inode:                 107538721
   Hard links:            1
   MIME type:             text/x-shellscript
-  SHA-256:               c7005598c569fece99da5fabffae9170c723d760f71d3bc08bf16e416b37769b
-  Last git commit:       08bbd32 2026-10-06 16:08:02 -0400 add claude response
+  SHA-256:               1dfcaebaa5a591662df2e8ea260211b27500709b26d5406fd81dbd3bb76784ad
+  Last git commit:       700ff61 2026-12-18 09:22:31 -0500 add claude response
 
 --- CONTENT ---
 #!/usr/bin/env bash
@@ -1396,35 +1414,33 @@ for arg in "$@"; do
   esac
 done
 
-log "1/9 bootstrap"
+log "1/8 bootstrap"
 ./scripts/bootstrap.sh
-log "2/9 format check"
+log "2/8 format check"
 ./scripts/format.sh --check
-log "3/9 lint"
+log "3/8 lint"
 ./scripts/lint.sh
-log "4/9 typecheck (TypeScript 7)"
+log "4/8 typecheck (TypeScript 7.1)"
 ./scripts/typecheck.sh
-log "5/9 typecheck (TypeScript 7.1 preview)"
-./scripts/typecheck-next.sh
-log "6/9 unit tests"
+log "5/8 unit tests"
 ./scripts/test-unit.sh
-log "7/9 build"
+log "6/8 build"
 ./scripts/build.sh
 if (( RUN_E2E )); then
   if (( E2E_HOST )); then
-    log "8/9 end-to-end tests (host, --e2e-host)"
+    log "7/8 end-to-end tests (host, --e2e-host)"
     ./scripts/test-e2e.sh
   elif command -v "${CONTAINER_ENGINE:-podman}" >/dev/null 2>&1; then
-    log "8/9 end-to-end tests (container — see ADR 0017)"
+    log "7/8 end-to-end tests (container — see ADR 0017)"
     ./scripts/test-e2e-container.sh
   else
-    log "8/9 end-to-end tests (host — ${CONTAINER_ENGINE:-podman} not found)"
+    log "7/8 end-to-end tests (host — ${CONTAINER_ENGINE:-podman} not found)"
     ./scripts/test-e2e.sh
   fi
 else
-  log "8/9 end-to-end tests — skipped (--no-e2e)"
+  log "7/8 end-to-end tests — skipped (--no-e2e)"
 fi
-log "9/9 export repository dump"
+log "8/8 export repository dump"
 ./export.sh >/dev/null
 log "all checks passed ✔"
 
@@ -1438,18 +1454,18 @@ log "all checks passed ✔"
   Relative path:         compose.yaml
   Absolute path:         /home/kushal/src/ts/kphoto/compose.yaml
   Size:                  673 B (673 bytes)
-  Last modified:         2026-11-17 10:26:09.000000000 -0500
+  Last modified:         2026-12-18 09:13:06.000000000 -0500
   Permissions:           -rw-r--r--
   Owner:                 kushal:kushal
-  Inode:                 87354272
+  Inode:                 107538722
   Hard links:            1
   MIME type:             text/plain
-  SHA-256:               a8df5ae01fac4272e9fcc6bc56aac0452cb2481fcd883f53417f1c495f2d5d2d
-  Last git commit:       ae7a357 2026-11-17 10:29:12 -0500 add claude response
+  SHA-256:               f37606350363bc87b0e2713c0ec47a91478cfd43b81f4d73b5012a8476db5c03
+  Last git commit:       700ff61 2026-12-18 09:22:31 -0500 add claude response
 
 --- CONTENT ---
 x-base: &base
-  image: mcr.microsoft.com/playwright:v1.65.1-noble@sha256:1507cbfc550a63a6b7396791ca4f00df17beb56342d2447b3f106c306f525579
+  image: mcr.microsoft.com/playwright:v1.66.1-noble@sha256:6e51ecafc37cbc4a35e851b5610767561f89e7f0de7d2e91032b74a24f854199
   init: true
   ipc: host
   working_dir: /work
@@ -5782,15 +5798,15 @@ values simply lack it and read as the standard font.
   File name:             0014-yarn-and-dependency-policy.md
   Relative path:         docs/adr/0014-yarn-and-dependency-policy.md
   Absolute path:         /home/kushal/src/ts/kphoto/docs/adr/0014-yarn-and-dependency-policy.md
-  Size:                  2.0 KiB (2114 bytes)
-  Last modified:         2026-11-06 13:37:27.000000000 -0500
+  Size:                  2.2 KiB (2285 bytes)
+  Last modified:         2026-12-18 09:13:35.000000000 -0500
   Permissions:           -rw-r--r--
   Owner:                 kushal:kushal
-  Inode:                 69727815
+  Inode:                 107538725
   Hard links:            1
   MIME type:             text/plain
-  SHA-256:               6d044a36d6abc8e372a1646e217d53ff5ffbbb18a8674910ee878c329f47d223
-  Last git commit:       ca040ef 2026-11-06 13:44:41 -0500 add claude response
+  SHA-256:               bb658fdda8cd7b914b83c48c408b80420d58e233eb6a6f0db5c2f5cbb0e0beb1
+  Last git commit:       700ff61 2026-12-18 09:22:31 -0500 add claude response
 
 --- CONTENT ---
 # 14. Yarn 4 via corepack, exact pins, and the minimal-age quarantine
@@ -5844,6 +5860,11 @@ Node 25+ no longer bundles corepack, so "provided by corepack" now means a
 corepack version pinned in `scripts/lib.sh` and installed by the scripts
 into the user cache (ADR 0039). `sudo corepack enable` is no longer needed
 on any machine.
+
+## Amendment (2026-12-18)
+
+A release younger than 72 hours may be taken on request through an
+exact-version entry in `npmPreapprovedPackages` (ADR 0045). Yarn is 4.19.0.
 
 
 ################################################################################
@@ -7040,15 +7061,15 @@ which is acceptable for a static site.
   File name:             0031-typescript-7-only-compiler.md
   Relative path:         docs/adr/0031-typescript-7-only-compiler.md
   Absolute path:         /home/kushal/src/ts/kphoto/docs/adr/0031-typescript-7-only-compiler.md
-  Size:                  1.4 KiB (1507 bytes)
-  Last modified:         2026-10-09 09:26:45.000000000 -0400
+  Size:                  1.6 KiB (1728 bytes)
+  Last modified:         2026-12-18 09:13:35.000000000 -0500
   Permissions:           -rw-r--r--
   Owner:                 kushal:kushal
-  Inode:                 65597911
+  Inode:                 107538726
   Hard links:            1
   MIME type:             text/plain
-  SHA-256:               15601afb9ae1d40da5b4ee2b0e470f89144dc21d93b7e627aae580b8f0e90345
-  Last git commit:       08bbd32 2026-10-06 16:08:02 -0400 add claude response
+  SHA-256:               85501c591d0934318ce85b938ddf4fe262db3227e269cb8cded11f258f24eb3c
+  Last git commit:       700ff61 2026-12-18 09:22:31 -0500 add claude response
 
 --- CONTENT ---
 # 31. TypeScript 7 is the only compiler; TypeScript 6 is a lint-only API facade
@@ -7089,6 +7110,12 @@ typescript-eslint supports TypeScript 7.1's API, replace the
 `typescript` alias with `typescript@7.1.x`, drop `typescript-native`, and
 supersede this ADR.
 
+## Amendment (2026-12-18)
+
+`typescript-native` is `npm:typescript@7.1.2` (ADR 0043). typescript-eslint
+8.76.0 still needs the 6.0 facade; its experimental TypeScript 7.1 backend
+was evaluated and not adopted (ADR 0044).
+
 
 ################################################################################
 # FILE: docs/adr/0032-explicit-ts-extensions-and-7-1-gate.md
@@ -7098,15 +7125,15 @@ supersede this ADR.
   File name:             0032-explicit-ts-extensions-and-7-1-gate.md
   Relative path:         docs/adr/0032-explicit-ts-extensions-and-7-1-gate.md
   Absolute path:         /home/kushal/src/ts/kphoto/docs/adr/0032-explicit-ts-extensions-and-7-1-gate.md
-  Size:                  1.4 KiB (1532 bytes)
-  Last modified:         2026-11-17 10:19:14.000000000 -0500
+  Size:                  1.7 KiB (1825 bytes)
+  Last modified:         2026-12-18 09:13:35.000000000 -0500
   Permissions:           -rw-r--r--
   Owner:                 kushal:kushal
-  Inode:                 87315839
+  Inode:                 107538727
   Hard links:            1
   MIME type:             text/plain
-  SHA-256:               3af42e0cbcd04916cce6074172fdaf1ff071971cb9fac1114fc61b9e788635b6
-  Last git commit:       feb2a6f 2026-11-17 10:22:37 -0500 add claude response
+  SHA-256:               33299686f3d1d2f7acccbb3a6c938e822002c8dbd4119a7517e18f0b4c2a7b02
+  Last git commit:       700ff61 2026-12-18 09:22:31 -0500 add claude response
 
 --- CONTENT ---
 # 32. Explicit `.ts` import extensions and a TypeScript 7.1 preview gate
@@ -7115,7 +7142,7 @@ Date: 2026-10-06
 
 ## Status
 
-Accepted
+Accepted. Amended by [ADR 0043](0043-typescript-7-1-compiler-and-retired-preview-gate.md).
 
 ## Context
 
@@ -7150,6 +7177,12 @@ exists. It now pins `7.1.0-beta`; the code type-checks under it unchanged.
 clears the 72-hour gate, milestone or nightly. No 7.1 release candidate
 exists, so it moves from `7.1.0-beta` to the nightly `7.1.0-dev.20261114.1`;
 the code type-checks under it unchanged.
+
+## Amendment (2026-12-18)
+
+TypeScript 7.1 is stable and is the main compiler. The preview gate,
+`typescript-native-next` and `scripts/typecheck-next.sh` are removed
+(ADR 0043). The `.ts` extension rules stand.
 
 
 ################################################################################
@@ -7490,15 +7523,15 @@ reuse. Removing them breaks only the lab's flipbook, not the rest of the site.
   File name:             0039-yarn-without-bundled-corepack.md
   Relative path:         docs/adr/0039-yarn-without-bundled-corepack.md
   Absolute path:         /home/kushal/src/ts/kphoto/docs/adr/0039-yarn-without-bundled-corepack.md
-  Size:                  2.8 KiB (2934 bytes)
-  Last modified:         2026-11-06 13:37:18.000000000 -0500
+  Size:                  3.0 KiB (3108 bytes)
+  Last modified:         2026-12-18 09:13:35.000000000 -0500
   Permissions:           -rw-r--r--
   Owner:                 kushal:kushal
-  Inode:                 69727818
+  Inode:                 107538728
   Hard links:            1
   MIME type:             text/plain
-  SHA-256:               20e7513c299aab264360a71c813cf1dc325e06534cd9c2d4335e9359fe262a39
-  Last git commit:       ca040ef 2026-11-06 13:44:41 -0500 add claude response
+  SHA-256:               8c95c067b0a27a503296522298ac094584da4bf4ff45a40ea8d52c3d930c18e9
+  Last git commit:       700ff61 2026-12-18 09:22:31 -0500 add claude response
 
 --- CONTENT ---
 # 39. Scripts provision a pinned corepack; Node's bundled one is never used
@@ -7562,6 +7595,11 @@ on the Actions runner, regardless of Node version or what else is
 installed. The first run on a machine needs the npm registry (it already
 needed it for Yarn itself). Upgrading corepack is a one-line change in
 `lib.sh`, kept current like any other pin.
+
+## Amendment (2026-12-18)
+
+`KPHOTO_COREPACK_VERSION` is 0.37.0. The cache directory name carries the
+version, so the new corepack installs once per machine on the next run.
 
 
 ################################################################################
@@ -7760,6 +7798,180 @@ every deployment. Adding another font is one entry in `FONTS`, one in
 `FONT_FILES`, one `@font-face`, two message keys and one CSS rule. The font
 is the project owner's own handwriting and ships under the repository
 license.
+
+
+################################################################################
+# FILE: docs/adr/0043-typescript-7-1-compiler-and-retired-preview-gate.md
+################################################################################
+
+--- METADATA ---
+  File name:             0043-typescript-7-1-compiler-and-retired-preview-gate.md
+  Relative path:         docs/adr/0043-typescript-7-1-compiler-and-retired-preview-gate.md
+  Absolute path:         /home/kushal/src/ts/kphoto/docs/adr/0043-typescript-7-1-compiler-and-retired-preview-gate.md
+  Size:                  1.1 KiB (1221 bytes)
+  Last modified:         2026-12-18 09:13:35.000000000 -0500
+  Permissions:           -rw-r--r--
+  Owner:                 kushal:kushal
+  Inode:                 107538729
+  Hard links:            1
+  MIME type:             text/plain
+  SHA-256:               db2f53167beee2a53129e0f2906b9b9c35d39671320096efb203df40a96dc33a
+  Last git commit:       700ff61 2026-12-18 09:22:31 -0500 add claude response
+
+--- CONTENT ---
+# 43. TypeScript 7.1 is the compiler; the preview gate is retired
+
+Date: 2026-12-18
+
+## Status
+
+Accepted. Amends ADRs [0031](0031-typescript-7-only-compiler.md) and
+[0032](0032-explicit-ts-extensions-and-7-1-gate.md).
+
+## Context
+
+TypeScript 7.1.2 is the first stable 7.1 release (`latest` on npm,
+2026-12-17). ADR 0032 kept a second type-check on a 7.1 pre-release so 7.1
+could not surprise us, and said the pin folds into the main compiler once
+7.1 is stable. The code type-checks under 7.1.2 unchanged.
+
+The next line, 7.2, exists only as nightlies. The standing instruction is
+"latest stable".
+
+## Decision
+
+- `typescript-native` = `npm:typescript@7.1.2` is the only compiler:
+  `yarn typecheck`, `scripts/typecheck.sh` and the editor
+  (`js/ts.tsdk.path`).
+- `typescript-native-next`, `yarn typecheck:next`,
+  `scripts/typecheck-next.sh`, its `check.sh` step and its CI step are
+  removed. `check.sh` has eight steps.
+- No 7.2 gate is added while 7.2 has no beta. One may be added, as a new
+  ADR, when it does.
+
+## Consequences
+
+One compiler, one type-check, one CI step fewer. 7.2 changes surface only
+when we bump to it deliberately. `tsconfig.json` must type-check under 6.0
+(the lint facade, ADR 0031) and 7.1.
+
+
+################################################################################
+# FILE: docs/adr/0044-lint-keeps-the-typescript-6-facade.md
+################################################################################
+
+--- METADATA ---
+  File name:             0044-lint-keeps-the-typescript-6-facade.md
+  Relative path:         docs/adr/0044-lint-keeps-the-typescript-6-facade.md
+  Absolute path:         /home/kushal/src/ts/kphoto/docs/adr/0044-lint-keeps-the-typescript-6-facade.md
+  Size:                  1.2 KiB (1285 bytes)
+  Last modified:         2026-12-18 09:13:35.000000000 -0500
+  Permissions:           -rw-r--r--
+  Owner:                 kushal:kushal
+  Inode:                 107538730
+  Hard links:            1
+  MIME type:             text/plain
+  SHA-256:               522d99db5665aad7e783e66808107cb25acd7f6385a140d5934fd2cb73becfba
+  Last git commit:       700ff61 2026-12-18 09:22:31 -0500 add claude response
+
+--- CONTENT ---
+# 44. Lint keeps the TypeScript 6 facade; the experimental tsgo backend is not adopted
+
+Date: 2026-12-18
+
+## Status
+
+Accepted. Confirms [ADR 0031](0031-typescript-7-only-compiler.md).
+
+## Context
+
+ADR 0031 said to drop the `@typescript/typescript6` facade once
+typescript-eslint supports TypeScript 7.1's API. typescript-eslint 8.76.0
+still declares the peer `typescript >=4.8.4 <6.1.0` and loads it at
+startup. It adds an experimental backend, selected with
+`projectService.EXPERIMENTAL_backend: 'tsgo'` or
+`TYPESCRIPT_ESLINT_EXPERIMENTAL_BACKEND=tsgo`, that takes type information
+from a TypeScript 7.1 build aliased as `@typescript/native`.
+
+Evaluated on this repository with 7.1.2:
+
+- every rule passes and type-aware rules (`no-floating-promises`,
+  `no-unnecessary-type-assertion`, `require-await`) still fire;
+- `typescript` (the 6.0 facade) is still loaded, so the facade cannot go;
+- a full `yarn lint` takes about 1.6× as long.
+
+## Decision
+
+Lint keeps the classic API through the facade. The experimental backend is
+not enabled and `@typescript/native` is not installed.
+
+## Consequences
+
+Lint stays on the supported path and at its current speed. Revisit when
+typescript-eslint drops the `<6.1.0` peer or makes the backend stable; then
+supersede ADR 0031 as it describes.
+
+
+################################################################################
+# FILE: docs/adr/0045-exact-version-quarantine-preapprovals.md
+################################################################################
+
+--- METADATA ---
+  File name:             0045-exact-version-quarantine-preapprovals.md
+  Relative path:         docs/adr/0045-exact-version-quarantine-preapprovals.md
+  Absolute path:         /home/kushal/src/ts/kphoto/docs/adr/0045-exact-version-quarantine-preapprovals.md
+  Size:                  1.5 KiB (1616 bytes)
+  Last modified:         2026-12-18 09:13:35.000000000 -0500
+  Permissions:           -rw-r--r--
+  Owner:                 kushal:kushal
+  Inode:                 107538731
+  Hard links:            1
+  MIME type:             text/plain
+  SHA-256:               b31c76c0951725badc1a5347cf61b29d82700d91363efdee10872f6f4b03bd81
+  Last git commit:       700ff61 2026-12-18 09:22:31 -0500 add claude response
+
+--- CONTENT ---
+# 45. Exact-version preapprovals for releases inside the 72-hour gate
+
+Date: 2026-12-18
+
+## Status
+
+Accepted. Amends [ADR 0014](0014-yarn-and-dependency-policy.md).
+
+## Context
+
+`npmMinimalAgeGate: 4320` keeps every version younger than 72 hours out of
+the install. On 2026-12-18 that excluded TypeScript 7.1.2 (published
+2026-12-17) and Playwright 1.66.1 (published the same day), both requested
+as the newest stable releases. TypeScript 7.1.2 also pulls 21
+`@typescript/typescript-<platform>@7.1.2` binaries, and Playwright pulls
+`playwright` and `playwright-core`.
+
+Yarn 4.19 offers `npmPreapprovedPackages`: descriptors or name globs that
+skip the gate. A bare name or a name glob would skip it for every future
+version.
+
+## Decision
+
+- An exception names one exact version: `typescript@7.1.2`,
+  `@typescript/typescript-*@7.1.2`, `@playwright/test@1.66.1`,
+  `playwright@1.66.1`, `playwright-core@1.66.1`. The glob covers names
+  only; the range is still one version.
+- Every other package, and every later version of these, stays behind the
+  gate.
+- `src/versionSync.test.ts` fails if an entry is not `name@x.y.z` or if no
+  devDependency is pinned at that version under a related name, so bumping
+  a pin forces the stale entry out.
+- Entries are removed in the first routine bump after they turn 72 hours
+  old, when they no longer change anything.
+
+## Consequences
+
+A requested release can be taken on the day it ships, visibly and for that
+release only; the lockfile still records its checksum. The cost is three
+days of exposure for those packages, accepted deliberately and reviewed in
+the same commit.
 
 
 ################################################################################
@@ -9227,15 +9439,15 @@ jobs:
   File name:             verify.yml
   Relative path:         .github/workflows/verify.yml
   Absolute path:         /home/kushal/src/ts/kphoto/.github/workflows/verify.yml
-  Size:                  1.7 KiB (1816 bytes)
-  Last modified:         2026-11-17 10:26:09.000000000 -0500
+  Size:                  1.6 KiB (1727 bytes)
+  Last modified:         2026-12-18 09:13:06.000000000 -0500
   Permissions:           -rw-r--r--
   Owner:                 kushal:kushal
-  Inode:                 87354269
+  Inode:                 107538717
   Hard links:            1
   MIME type:             text/plain
-  SHA-256:               bdb4757d138f382d81456e919a71bb9a147c4e887dfdbc8735b9636856408edd
-  Last git commit:       ae7a357 2026-11-17 10:29:12 -0500 add claude response
+  SHA-256:               2bc2b220c87f2b499efe2001f29c65f5f38f6d57de09e6acd91de74d36f3d6c1
+  Last git commit:       700ff61 2026-12-18 09:22:31 -0500 add claude response
 
 --- CONTENT ---
 name: verify
@@ -9273,11 +9485,8 @@ jobs:
       - name: Lint
         run: ./scripts/lint.sh
 
-      - name: Typecheck (TypeScript 7)
+      - name: Typecheck (TypeScript 7.1)
         run: ./scripts/typecheck.sh
-
-      - name: Typecheck (TypeScript 7.1 preview)
-        run: ./scripts/typecheck-next.sh
 
       - name: Unit tests
         run: ./scripts/test-unit.sh
@@ -9288,7 +9497,7 @@ jobs:
   e2e:
     runs-on: ubuntu-latest
     container:
-      image: mcr.microsoft.com/playwright:v1.65.1-noble@sha256:1507cbfc550a63a6b7396791ca4f00df17beb56342d2447b3f106c306f525579
+      image: mcr.microsoft.com/playwright:v1.66.1-noble@sha256:6e51ecafc37cbc4a35e851b5610767561f89e7f0de7d2e91032b74a24f854199
       options: --init --ipc=host
     env:
       HOME: /root
@@ -10061,15 +10270,15 @@ For more information on this, and how to apply and follow the GNU AGPL, see
   File name:             package.json
   Relative path:         package.json
   Absolute path:         /home/kushal/src/ts/kphoto/package.json
-  Size:                  1.3 KiB (1352 bytes)
-  Last modified:         2026-11-17 10:26:09.000000000 -0500
+  Size:                  1.1 KiB (1201 bytes)
+  Last modified:         2026-12-18 09:03:31.000000000 -0500
   Permissions:           -rw-r--r--
   Owner:                 kushal:kushal
-  Inode:                 87354273
+  Inode:                 107538732
   Hard links:            1
   MIME type:             application/json
-  SHA-256:               5e4becd250169e925540cdb01b84b97ba653349b84a6c4993864bf62a4876092
-  Last git commit:       ae7a357 2026-11-17 10:29:12 -0500 add claude response
+  SHA-256:               e320a492b337d887c1910586b0a6830f5703b9bcc7f047533a3dd908c0ea5a2f
+  Last git commit:       700ff61 2026-12-18 09:22:31 -0500 add claude response
 
 --- CONTENT ---
 {
@@ -10079,7 +10288,7 @@ For more information on this, and how to apply and follow the GNU AGPL, see
   "description": "A demonstration of what is possible with TypeScript 7 and the modern web — a zero-runtime-dependency static blog.",
   "license": "AGPL-3.0-or-later",
   "type": "module",
-  "packageManager": "yarn@4.18.1",
+  "packageManager": "yarn@4.19.0",
   "engines": {
     "node": ">=24"
   },
@@ -10088,7 +10297,6 @@ For more information on this, and how to apply and follow the GNU AGPL, see
     "build": "vite build",
     "preview": "vite preview",
     "typecheck": "node node_modules/typescript-native/bin/tsc --noEmit",
-    "typecheck:next": "node node_modules/typescript-native-next/bin/tsc --noEmit",
     "lint": "eslint . --max-warnings 0",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
@@ -10099,19 +10307,18 @@ For more information on this, and how to apply and follow the GNU AGPL, see
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
-    "@playwright/test": "1.65.1",
-    "@types/node": "26.6.6",
-    "@vitest/coverage-v8": "5.1.0",
-    "eslint": "10.15.0",
-    "eslint-config-prettier": "10.1.8",
+    "@playwright/test": "1.66.1",
+    "@types/node": "26.6.12",
+    "@vitest/coverage-v8": "5.1.2",
+    "eslint": "10.17.0",
+    "eslint-config-prettier": "10.2.0",
     "jiti": "2.7.0",
-    "prettier": "3.10.1",
+    "prettier": "3.10.3",
     "typescript": "npm:@typescript/typescript6@6.0.2",
-    "typescript-eslint": "8.72.2",
-    "typescript-native": "npm:typescript@7.0.2",
-    "typescript-native-next": "npm:typescript@7.1.0-dev.20261114.1",
-    "vite": "8.3.8",
-    "vitest": "5.1.0"
+    "typescript-eslint": "8.76.0",
+    "typescript-native": "npm:typescript@7.1.2",
+    "vite": "8.4.4",
+    "vitest": "5.1.2"
   }
 }
 
@@ -15857,15 +16064,15 @@ yarn.lock
   File name:             README.md
   Relative path:         README.md
   Absolute path:         /home/kushal/src/ts/kphoto/README.md
-  Size:                  18.8 KiB (19314 bytes)
-  Last modified:         2026-11-17 10:26:19.000000000 -0500
+  Size:                  19.1 KiB (19659 bytes)
+  Last modified:         2026-12-18 09:13:57.000000000 -0500
   Permissions:           -rw-r--r--
   Owner:                 kushal:kushal
-  Inode:                 87354271
+  Inode:                 107538720
   Hard links:            1
   MIME type:             text/plain
-  SHA-256:               b2f1ba7ea9f2306de95a7a6a34fb29c346a8c7c306045713b7d38df515e7d650
-  Last git commit:       ae7a357 2026-11-17 10:29:12 -0500 add claude response
+  SHA-256:               635b68e93998d9314faf895d0a5a91c3803815a76e9c8271c1038a19f19fcf77
+  Last git commit:       700ff61 2026-12-18 09:22:31 -0500 add claude response
 
 --- CONTENT ---
 # kphoto
@@ -15961,8 +16168,7 @@ these same scripts, so local and CI behaviour cannot drift.
 | `./scripts/dev.sh`                | Dev server; every route renders live from `content/`      |
 | `./scripts/format.sh`             | Prettier write mode (`--check` to verify only)            |
 | `./scripts/lint.sh`               | ESLint, type-aware rules, zero warnings allowed           |
-| `./scripts/typecheck.sh`          | `tsc --noEmit` with the TypeScript 7 native compiler      |
-| `./scripts/typecheck-next.sh`     | Same with the pinned TypeScript 7.1 preview               |
+| `./scripts/typecheck.sh`          | `tsc --noEmit` with the TypeScript 7.1 native compiler    |
 | `./scripts/test-unit.sh`          | Vitest unit suite with V8 coverage                        |
 | `./scripts/build.sh`              | Static build into `dist/` (pages + feed + sitemap)        |
 | `./scripts/test-e2e.sh`           | Playwright suite against a preview of `dist/`             |
@@ -16147,30 +16353,39 @@ and every non-obvious decision has an ADR in [docs/adr/](docs/adr/).
 
 | Tool                         | Version                                           | Role                                             |
 | ---------------------------- | ------------------------------------------------- | ------------------------------------------------ |
-| TypeScript (native compiler) | 7.0.2                                             | Every type-check and the editor                  |
-| TypeScript 7.1 preview gate  | 7.1.0-dev.20261114.1                              | Second type-check so 7.1 never surprises us      |
+| TypeScript (native compiler) | 7.1.2                                             | Every type-check and the editor                  |
 | `@typescript/typescript6`    | 6.0.2                                             | API facade for typescript-eslint only            |
-| Vite                         | 8.3.8                                             | Dev server, bundler (Rolldown), SSG plugin host  |
-| Vitest + coverage-v8         | 5.1.0                                             | Unit tests with V8 coverage                      |
-| Playwright                   | 1.65.1                                            | E2E in the `v1.65.1-noble` image                 |
-| ESLint + typescript-eslint   | 10.15.0 / 8.72.2                                  | Strict type-checked linting, zero warnings       |
-| Prettier                     | 3.10.1                                            | Formatting                                       |
-| Yarn                         | 4.18.1                                            | Package manager, 72-hour minimal-age gate        |
-| corepack                     | 0.36.0                                            | Pinned in `scripts/lib.sh`, runs the pinned Yarn |
+| Vite                         | 8.4.4                                             | Dev server, bundler (Rolldown), SSG plugin host  |
+| Vitest + coverage-v8         | 5.1.2                                             | Unit tests with V8 coverage                      |
+| Playwright                   | 1.66.1                                            | E2E in the `v1.66.1-noble` image                 |
+| ESLint + typescript-eslint   | 10.17.0 / 8.76.0                                  | Strict type-checked linting, zero warnings       |
+| Prettier                     | 3.10.3                                            | Formatting                                       |
+| Yarn                         | 4.19.0                                            | Package manager, 72-hour minimal-age gate        |
+| corepack                     | 0.37.0                                            | Pinned in `scripts/lib.sh`, runs the pinned Yarn |
 | Node                         | 26 LTS in CI (`.node-version`), ≥ 24              | Build runtime only                               |
 | GitHub Actions               | checkout v7, setup-node v7, cache v6, Pages v6/v5 | CI and deployment                                |
 
-typescript-eslint cannot load TypeScript 7 until 7.1's API ships, so the
-package named `typescript` is the official `@typescript/typescript6` facade,
-used by the linter alone
-([ADR 0031](docs/adr/0031-typescript-7-only-compiler.md)). The 7.1 gate pins
-the newest 7.1 pre-release — milestone or nightly — past the quarantine
-([ADR 0032](docs/adr/0032-explicit-ts-extensions-and-7-1-gate.md)). VS Code:
+TypeScript 7.1 is stable, so it is the one compiler and the 7.1 preview
+gate is gone ([ADR 0043](docs/adr/0043-typescript-7-1-compiler-and-retired-preview-gate.md)).
+typescript-eslint still requires the classic API (`typescript <6.1.0`), so
+the package named `typescript` is the official `@typescript/typescript6`
+facade, used by the linter alone
+([ADR 0031](docs/adr/0031-typescript-7-only-compiler.md)). Its experimental
+TypeScript 7.1 backend passes every rule here but still loads the facade and
+lints about 1.6× slower, so it stays off
+([ADR 0044](docs/adr/0044-lint-keeps-the-typescript-6-facade.md)). VS Code:
 install the recommended _TypeScript (Native Preview)_ extension.
 
 Dependencies are exact-pinned and `yarn.lock` is committed. "Latest" means
 latest that has been public for 72 hours
-([ADR 0014](docs/adr/0014-yarn-and-dependency-policy.md)). To upgrade:
+([ADR 0014](docs/adr/0014-yarn-and-dependency-policy.md)). A newer release
+can be taken on purpose with an exact-version entry in
+`npmPreapprovedPackages` in `.yarnrc.yml` — today TypeScript 7.1.2 and
+Playwright 1.66.1, both published 2026-12-17. The unit suite rejects any
+entry that is not one exact version of a pinned package, and entries are
+dropped once they pass 72 hours
+([ADR 0045](docs/adr/0045-exact-version-quarantine-preapprovals.md)). To
+upgrade:
 
 ```bash
 npx npm-check-updates          # respects npmMinimalAgeGate from .yarnrc.yml
@@ -16178,8 +16393,7 @@ yarn up <package>@<version>    # one deliberate bump at a time
 ./check.sh
 ```
 
-The `npm:` aliases (`typescript-native`, `typescript-native-next`,
-`typescript`) are not reported by npm-check-updates; check
+The `npm:` aliases (`typescript-native`, `typescript`) are not reported by npm-check-updates; check
 `npm view typescript dist-tags` by hand. When `@playwright/test` moves, the
 image tag and digest in `compose.yaml` and `.github/workflows/verify.yml`
 move with it. The digest is the manifest digest, not the image ID that
@@ -16190,7 +16404,7 @@ move with it. The digest is the manifest digest, not the image ID that
 
 Node 25 and later no longer ship corepack, and the Playwright image carries
 classic Yarn 1. The scripts therefore never rely on whatever `yarn` or
-`corepack` a machine has: `scripts/lib.sh` installs corepack 0.36.0 into
+`corepack` a machine has: `scripts/lib.sh` installs corepack 0.37.0 into
 `~/.cache/kphoto/` once, puts a `yarn` shim for the `packageManager` version
 first on `PATH`, and every script, CI step and container service goes
 through it ([ADR 0039](docs/adr/0039-yarn-without-bundled-corepack.md)).
@@ -16477,19 +16691,19 @@ audio_convert_dir() {
   Relative path:         scripts/lib.sh
   Absolute path:         /home/kushal/src/ts/kphoto/scripts/lib.sh
   Size:                  1.6 KiB (1696 bytes)
-  Last modified:         2026-11-06 13:35:08.000000000 -0500
+  Last modified:         2026-12-18 09:05:01.000000000 -0500
   Permissions:           -rwxr-xr-x
   Owner:                 kushal:kushal
-  Inode:                 69727822
+  Inode:                 107538734
   Hard links:            1
   MIME type:             text/x-shellscript
-  SHA-256:               27864564cafa7d0b3878e930967f443101a8fe17c83c3275fd254f29ad7b3b10
-  Last git commit:       ca040ef 2026-11-06 13:44:41 -0500 add claude response
+  SHA-256:               26e5e0c8ec17fae6cf10789a888cf15b96eafb48a74a79da4b2432dfaca11b0e
+  Last git commit:       700ff61 2026-12-18 09:22:31 -0500 add claude response
 
 --- CONTENT ---
 #!/usr/bin/env bash
 
-KPHOTO_COREPACK_VERSION=0.36.0
+KPHOTO_COREPACK_VERSION=0.37.0
 export COREPACK_ENABLE_DOWNLOAD_PROMPT=0
 
 log() { printf '\033[1;34m[%s]\033[0m %s\n' "$(date +%H:%M:%S)" "$*"; }
@@ -16701,36 +16915,6 @@ ensure_node; ensure_deps
 log "running unit tests with coverage (vitest)"
 yarn test:coverage
 log "unit tests complete"
-
-
-################################################################################
-# FILE: scripts/typecheck-next.sh
-################################################################################
-
---- METADATA ---
-  File name:             typecheck-next.sh
-  Relative path:         scripts/typecheck-next.sh
-  Absolute path:         /home/kushal/src/ts/kphoto/scripts/typecheck-next.sh
-  Size:                  322 B (322 bytes)
-  Last modified:         2026-10-09 09:26:47.000000000 -0400
-  Permissions:           -rwxr-xr-x
-  Owner:                 kushal:kushal
-  Inode:                 65597942
-  Hard links:            1
-  MIME type:             text/x-shellscript
-  SHA-256:               b3182a0d4e007b4efde3989f8bf3dffe3877de75bb64ec9cc8656e2fe12778b2
-  Last git commit:       08bbd32 2026-10-06 16:08:02 -0400 add claude response
-
---- CONTENT ---
-#!/usr/bin/env bash
-set -euo pipefail
-HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-. "$HERE/lib.sh"
-cd "$(repo_root)"
-ensure_node; ensure_deps
-log "type-checking with $(node node_modules/typescript-native-next/bin/tsc --version) (TypeScript 7.1 preview)"
-yarn typecheck:next
-log "typecheck (7.1 preview) complete"
 
 
 ################################################################################
@@ -32294,15 +32478,15 @@ kp-font-picker {
   File name:             versionSync.test.ts
   Relative path:         src/versionSync.test.ts
   Absolute path:         /home/kushal/src/ts/kphoto/src/versionSync.test.ts
-  Size:                  3.2 KiB (3283 bytes)
-  Last modified:         2026-11-06 13:36:51.000000000 -0500
+  Size:                  4.3 KiB (4470 bytes)
+  Last modified:         2026-12-18 09:04:42.000000000 -0500
   Permissions:           -rw-r--r--
   Owner:                 kushal:kushal
-  Inode:                 69727824
+  Inode:                 107538736
   Hard links:            1
   MIME type:             text/javascript
-  SHA-256:               e297c7d5278c152cb1d17dfddec4e1c5fd3230ab62463b1f013fa0c85bfaa234
-  Last git commit:       ca040ef 2026-11-06 13:44:41 -0500 add claude response
+  SHA-256:               a239d60de8fa3b759fefe0575e020e9802dae07e69979bd51ada42702afd86b3
+  Last git commit:       700ff61 2026-12-18 09:22:31 -0500 add claude response
 
 --- CONTENT ---
 import { readFileSync } from 'node:fs';
@@ -32402,6 +32586,40 @@ describe('node version (ADR 0041)', () => {
         expect(source, file).toMatch(/node-version-file: \.node-version/);
       }
     }
+  });
+});
+
+describe('quarantine preapprovals (ADR 0045)', () => {
+  const block =
+    /^npmPreapprovedPackages:\n((?: {2}- .+\n?)*)/m.exec(read('.yarnrc.yml'))?.[1] ?? '';
+  const entries = block
+    .split('\n')
+    .filter((line) => line !== '')
+    .map((line) => line.replace(/^ {2}- /, '').replace(/^'(.*)'$/, '$1'));
+
+  const pins = Object.entries(packageJson.devDependencies ?? {}).flatMap(([name, spec]) => {
+    const match = /^(?:npm:(.+)@)?(\d+\.\d+\.\d+)$/.exec(spec);
+    if (!match?.[2]) {
+      return [];
+    }
+    const words = [name, match[1] ?? name].flatMap((value) =>
+      value.replace(/^@/, '').split(/[/-]/),
+    );
+    return [{ version: match[2], words }];
+  });
+
+  it.each(entries)('%s names one exact version', (entry) => {
+    expect(entry).toMatch(/^[@\w*./-]+@\d+\.\d+\.\d+$/);
+  });
+
+  it.each(entries)('%s belongs to a pinned devDependency at that version', (entry) => {
+    const at = entry.lastIndexOf('@');
+    const name = entry.slice(0, at);
+    const version = entry.slice(at + 1);
+    const owner = pins.find(
+      (pin) => pin.version === version && pin.words.some((word) => name.includes(word)),
+    );
+    expect(owner, entry).toBeDefined();
   });
 });
 
@@ -33365,15 +33583,15 @@ export default defineConfig({
   File name:             .yarnrc.yml
   Relative path:         .yarnrc.yml
   Absolute path:         /home/kushal/src/ts/kphoto/.yarnrc.yml
-  Size:                  75 B (75 bytes)
-  Last modified:         2026-10-09 09:26:45.000000000 -0400
+  Size:                  237 B (237 bytes)
+  Last modified:         2026-12-18 09:04:54.000000000 -0500
   Permissions:           -rw-r--r--
   Owner:                 kushal:kushal
-  Inode:                 65597812
+  Inode:                 107538718
   Hard links:            1
   MIME type:             text/plain
-  SHA-256:               c882b02432e32c8bd5ca87f042216c6b7a194656d7d3f1d4b17351270b60438e
-  Last git commit:       08bbd32 2026-10-06 16:08:02 -0400 add claude response
+  SHA-256:               a3af9e9f4dc381cc6768c272897953f7545f2d6d7f6922d7846a4147ec9f1e0f
+  Last git commit:       700ff61 2026-12-18 09:22:31 -0500 add claude response
 
 --- CONTENT ---
 enableGlobalCache: true
@@ -33382,14 +33600,21 @@ nodeLinker: node-modules
 
 npmMinimalAgeGate: 4320
 
+npmPreapprovedPackages:
+  - typescript@7.1.2
+  - '@typescript/typescript-*@7.1.2'
+  - '@playwright/test@1.66.1'
+  - playwright@1.66.1
+  - playwright-core@1.66.1
+
 
 ################################################################################
 # DUMP SUMMARY
 ################################################################################
-  Files dumped   : 535
-  Total size     : 582.0 MiB (610279793 bytes)
+  Files dumped   : 537
+  Total size     : 582.0 MiB (610286852 bytes)
   Output file    : /home/kushal/src/ts/kphoto/docs/llm/dump.txt
-  Completed at   : 2026-12-18T08:55:35-05:00
+  Completed at   : 2026-12-18T09:24:36-05:00
 ################################################################################
 # END OF DUMP
 ################################################################################

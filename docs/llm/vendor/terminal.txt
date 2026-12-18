@@ -396,4 +396,401 @@ kushal@fedora:~/src/ts/kphoto$ time rm scripts/typecheck-next.sh
 real	0m0.001s
 user	0m0.000s
 sys	0m0.001s
+kushal@fedora:~/src/ts/kphoto$ cd ~/src/ts/kphoto/; time bash check.sh
+[09:22:53] 1/8 bootstrap
+[09:22:53] installing corepack 0.37.0 into /home/kushal/.cache/kphoto/corepack-0.37.0
+[09:22:54] installing dependencies (yarn install --immutable)
+➤ YN0000: · Yarn 4.19.0
+➤ YN0000: ┌ Resolution step
+➤ YN0000: └ Completed
+➤ YN0000: ┌ Fetch step
+➤ YN0013: │ 59 packages were added to the project (+ 118.01 MiB).
+➤ YN0000: └ Completed in 2s 85ms
+➤ YN0000: ┌ Link step
+➤ YN0000: └ Completed in 0s 678ms
+➤ YN0000: · Done in 2s 840ms
+[09:22:57] bootstrap complete — try ./scripts/dev.sh
+[09:22:57] 2/8 format check
+[09:22:57] checking formatting (prettier --check)
+Checking formatting...
+All matched files use Prettier code style!
+[09:23:05] format complete
+[09:23:05] 3/8 lint
+[09:23:05] linting (eslint, zero warnings allowed)
+[09:23:09] lint complete
+[09:23:09] 4/8 typecheck (TypeScript 7.1)
+[09:23:09] type-checking with Version 7.1.2 (TypeScript 7 native compiler)
+[09:23:09] typecheck complete
+[09:23:09] 5/8 unit tests
+[09:23:09] running unit tests with coverage (vitest)
+
+ RUN  v5.1.2 /home/kushal/src/ts/kphoto
+      Coverage enabled with v8
+
+ ✓ src/lib/dates.test.ts (11 tests) 18ms
+ ✓ src/lib/flipbook.test.ts (32 tests) 12ms
+ ✓ src/i18n/format.test.ts (10 tests) 28ms
+ ✓ src/ssg/git.test.ts (2 tests) 13ms
+ ✓ src/client/themeInit.test.ts (15 tests) 15ms
+ ✓ src/client/liveStatsApi.test.ts (26 tests) 31ms
+ ✓ src/client/flipbookController.test.ts (17 tests) 12ms
+ ✓ src/lib/collections.test.ts (9 tests) 15ms
+ ✓ src/client/livePoller.test.ts (23 tests) 12ms
+ ✓ src/i18n/messages/messages.test.ts (4 tests) 15ms
+ ✓ src/i18n/translator.test.ts (9 tests) 12ms
+ ✓ src/lib/contentNarration.test.ts (12 tests) 22ms
+ ✓ src/lib/content.test.ts (32 tests) 36ms
+ ✓ src/client/storage.test.ts (22 tests) 10ms
+ ✓ src/client/liveStats.test.ts (49 tests) 13ms
+ ✓ src/i18n/locales.test.ts (9 tests) 7ms
+ ✓ src/ssg/loadContent.test.ts (3 tests) 13ms
+ ✓ src/versionSync.test.ts (21 tests) 8ms
+ ✓ src/lib/markdown.test.ts (19 tests) 10ms
+ ✓ src/lib/yaml.test.ts (11 tests) 9ms
+ ✓ src/client/narration.test.ts (27 tests) 13ms
+ ✓ src/components/narration.test.ts (10 tests) 15ms
+ ✓ src/components/flipbook.test.ts (10 tests) 10ms
+ ✓ src/client/font.test.ts (10 tests) 9ms
+ ✓ src/components/components.test.ts (56 tests) 24ms
+ ✓ src/lib/narration.test.ts (18 tests) 10ms
+ ✓ src/lib/frontmatter.test.ts (4 tests) 7ms
+ ✓ src/repoHygiene.test.ts (3 tests) 7ms
+ ✓ src/i18n/localizedContent.test.ts (9 tests) 7ms
+ ✓ src/pages/labs.test.ts (8 tests) 8ms
+ ✓ src/lib/buildInfo.test.ts (5 tests) 9ms
+ ✓ src/lib/slug.test.ts (5 tests) 15ms
+ ✓ src/client/flipbookPreferences.test.ts (9 tests) 7ms
+ ✓ src/client/theme.test.ts (7 tests) 6ms
+ ✓ src/client/circuitBreaker.test.ts (8 tests) 5ms
+ ✓ src/lib/sitemap.test.ts (2 tests) 4ms
+ ✓ src/lib/config.test.ts (6 tests) 4ms
+ ✓ src/client/locale.test.ts (5 tests) 4ms
+ ✓ src/lib/readingTime.test.ts (3 tests) 3ms
+ ✓ src/lib/html.test.ts (3 tests) 3ms
+ ✓ src/pages/routes.test.ts (26 tests) 16ms
+ ✓ src/lib/feed.test.ts (8 tests) 4ms
+
+ Test Files  42 passed (42)
+      Tests  578 passed (578)
+   Start at  09:23:10
+   Duration  919ms (transform 58%, import 18%, worker 15%, tests 9%)
+
+ % Coverage report from v8
+--------------------------|---------|----------|---------|---------|------------------------------------------------------
+File                      | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s                                    
+--------------------------|---------|----------|---------|---------|------------------------------------------------------
+All files                 |   76.14 |    74.01 |   76.76 |   75.99 |                                                      
+ client                   |   56.76 |    63.63 |   58.41 |    56.3 |                                                      
+  browser.ts              |       0 |        0 |       0 |       0 | 5-47                                                 
+  circuitBreaker.ts       |     100 |      100 |     100 |     100 |                                                      
+  flipbookController.ts   |     100 |      100 |     100 |     100 |                                                      
+  flipbookElement.ts      |       0 |        0 |       0 |       0 | 23-321                                               
+  flipbookPreferences.ts  |     100 |      100 |     100 |     100 |                                                      
+  font.ts                 |     100 |      100 |     100 |     100 |                                                      
+  livePoller.ts           |   98.46 |    96.42 |     100 |   98.46 | 121                                                  
+  liveStats.ts            |     100 |      100 |     100 |     100 |                                                      
+  liveStatsApi.ts         |     100 |    93.75 |     100 |     100 | 96                                                   
+  liveStatsElements.ts    |       0 |        0 |       0 |       0 | 30-211                                               
+  liveTestDoubles.ts      |   97.72 |      100 |   95.23 |   97.67 | 62                                                   
+  locale.ts               |     100 |    94.44 |     100 |     100 | 20                                                   
+  main.ts                 |       0 |        0 |       0 |       0 | 11-98                                                
+  narration.ts            |     100 |      100 |     100 |     100 |                                                      
+  narrationElement.ts     |       0 |        0 |       0 |       0 | 6-39                                                 
+  settingSelectElement.ts |       0 |        0 |       0 |       0 | 9-20                                                 
+  storage.ts              |     100 |      100 |     100 |     100 |                                                      
+  theme.ts                |     100 |      100 |     100 |     100 |                                                      
+  themeInit.ts            |     100 |      100 |     100 |     100 |                                                      
+ components               |    98.5 |    93.75 |   95.55 |   98.46 |                                                      
+  authorCard.ts           |    87.5 |    88.23 |   66.66 |    87.5 | 7-8                                                  
+  context.ts              |       0 |        0 |       0 |       0 |                                                      
+  flipbook.ts             |     100 |     87.5 |     100 |     100 | 29                                                   
+  fontPicker.ts           |     100 |      100 |     100 |     100 |                                                      
+  languageSwitcher.ts     |     100 |     87.5 |     100 |     100 | 34                                                   
+  liveStats.ts            |     100 |      100 |     100 |     100 |                                                      
+  narration.ts            |     100 |      100 |     100 |     100 |                                                      
+  postCard.ts             |     100 |      100 |     100 |     100 |                                                      
+  postMeta.ts             |     100 |      100 |     100 |     100 |                                                      
+  seriesNav.ts            |     100 |    92.85 |     100 |     100 | 29                                                   
+  settingSelect.ts        |     100 |      100 |     100 |     100 |                                                      
+  siteFooter.ts           |     100 |      100 |     100 |     100 |                                                      
+  siteHeader.ts           |     100 |      100 |     100 |     100 |                                                      
+  themePicker.ts          |     100 |      100 |     100 |     100 |                                                      
+ i18n                     |   98.94 |    94.44 |   97.29 |    98.9 |                                                      
+  format.ts               |     100 |    96.29 |     100 |     100 | 36                                                   
+  locales.ts              |     100 |      100 |     100 |     100 |                                                      
+  localizedContent.ts     |     100 |      100 |     100 |     100 |                                                      
+  safeHtml.ts             |     100 |      100 |     100 |     100 |                                                      
+  translator.ts           |   96.77 |    81.81 |    90.9 |   96.55 | 93                                                   
+ i18n/messages            |     100 |      100 |     100 |     100 |                                                      
+  en.ts                   |     100 |      100 |     100 |     100 |                                                      
+  es.ts                   |     100 |      100 |     100 |     100 |                                                      
+  index.ts                |     100 |      100 |     100 |     100 |                                                      
+ lib                      |   93.87 |    82.77 |   96.66 |   94.19 |                                                      
+  buildInfo.ts            |     100 |      100 |     100 |     100 |                                                      
+  collections.ts          |   97.05 |    78.57 |   88.88 |     100 | 41-56                                                
+  config.ts               |   66.66 |      100 |   33.33 |      80 | 49                                                   
+  content.ts              |   96.29 |    89.33 |     100 |   96.22 | 59,71,142,201,239,244,286,317                        
+  dates.ts                |   96.87 |       88 |     100 |   96.87 | 85                                                   
+  feed.ts                 |     100 |    66.66 |     100 |     100 | 10,16                                                
+  flipbook.ts             |     100 |      100 |     100 |     100 |                                                      
+  frontmatter.ts          |     100 |     87.5 |     100 |     100 | 13                                                   
+  html.ts                 |     100 |       50 |     100 |     100 | 10                                                   
+  markdown.ts             |   91.17 |    68.68 |   93.33 |   91.85 | 114,123-136,149                                      
+  narration.ts            |     100 |    83.33 |     100 |     100 | 24                                                   
+  readingTime.ts          |     100 |      100 |     100 |     100 |                                                      
+  sitemap.ts              |     100 |      100 |     100 |     100 |                                                      
+  slug.ts                 |     100 |      100 |     100 |     100 |                                                      
+  testFixtures.ts         |     100 |      100 |     100 |     100 |                                                      
+  types.ts                |     100 |      100 |     100 |     100 |                                                      
+  yaml.ts                 |   84.34 |    78.65 |     100 |   84.21 | 52-56,61-64,74,80,91,120,126,142,145,152,156,183,197 
+ pages                    |    99.4 |       80 |     100 |   99.39 |                                                      
+  authors.ts              |     100 |     62.5 |     100 |     100 | 11-40                                                
+  blogIndex.ts            |     100 |      100 |     100 |     100 |                                                      
+  home.ts                 |     100 |      100 |     100 |     100 |                                                      
+  labs.ts                 |     100 |      100 |     100 |     100 |                                                      
+  layout.ts               |   96.42 |    83.33 |     100 |   96.15 | 54                                                   
+  live.ts                 |     100 |      100 |     100 |     100 |                                                      
+  markdownPage.ts         |     100 |      100 |     100 |     100 |                                                      
+  notFound.ts             |     100 |      100 |     100 |     100 |                                                      
+  post.ts                 |     100 |       70 |     100 |     100 | 16-17                                                
+  routes.ts               |     100 |    88.88 |     100 |     100 | 110                                                  
+  series.ts               |     100 |      100 |     100 |     100 |                                                      
+  tags.ts                 |     100 |      100 |     100 |     100 |                                                      
+  testContext.ts          |     100 |      100 |     100 |     100 |                                                      
+ ssg                      |   16.52 |     3.77 |   32.14 |   16.81 |                                                      
+  git.ts                  |     100 |      100 |     100 |     100 |                                                      
+  loadContent.ts          |     100 |      100 |     100 |     100 |                                                      
+  vitePlugin.ts           |       0 |        0 |       0 |       0 | 17-200                                               
+--------------------------|---------|----------|---------|---------|------------------------------------------------------
+[09:23:11] unit tests complete
+[09:23:11] 6/8 build
+[09:23:11] building the static site (vite build + kphoto-ssg)
+vite v8.4.4 building client environment for production...
+✓ 22 modules transformed.
+computing gzip size...
+dist/.vite/manifest.json          0.34 kB │ gzip: 0.17 kB
+dist/assets/styles-D0A2h_j_.css   6.60 kB │ gzip: 2.05 kB
+dist/assets/client-D0TsybKa.js   21.77 kB │ gzip: 7.72 kB
+
+✓ built in 136ms
+kphoto-ssg: wrote 159 pages and feeds
+[09:23:12] build complete — output in dist/
+[09:23:12] 7/8 end-to-end tests (container — see ADR 0017)
+[09:23:12] running end-to-end tests in a container (podman compose run --rm e2e)
+>>>> Executing external compose provider "/usr/bin/podman-compose". Please see podman-compose(1) for how to disable this message. <<<<
+
+Trying to pull mcr.microsoft.com/playwright@sha256:6e51ecafc37cbc4a35e851b5610767561f89e7f0de7d2e91032b74a24f854199...
+Getting image source signatures
+Copying blob 5adc666b3e67 done   | 
+Copying blob 5fbabb95e882 done   | 
+Copying blob 973cd1c1109b done   | 
+Copying blob a0480e6dc841 done   | 
+Copying blob b87703488604 done   | 
+Copying blob 61a8e752248f done   | 
+Copying blob e41011197308 done   | 
+Copying config ea9839df5e done   | 
+Writing manifest to image destination
+[14:23:53] installing corepack 0.37.0 into /root/.cache/kphoto/corepack-0.37.0
+[14:23:53] building the static site (vite build + kphoto-ssg)
+vite v8.4.4 building client environment for production...
+✓ 22 modules transformed.
+computing gzip size...
+dist/.vite/manifest.json          0.34 kB │ gzip: 0.17 kB
+dist/assets/styles-D0A2h_j_.css   6.60 kB │ gzip: 2.05 kB
+dist/assets/client-D0TsybKa.js   21.77 kB │ gzip: 7.72 kB
+
+✓ built in 95ms
+kphoto-ssg: wrote 159 pages and feeds
+[14:23:56] build complete — output in dist/
+[14:23:56] using browsers preinstalled at /ms-playwright
+[14:23:56] running end-to-end tests (playwright)
+
+Running 176 tests using 8 workers
+
+  ✓    1 [chromium] › tests/e2e/i18n.spec.ts:44:3 › languages › a reader already in their language sees no suggestion (544ms)
+  ✓    2 [chromium] › tests/e2e/i18n.spec.ts:49:3 › languages › the localized home page links its own sections (880ms)
+  ✓    3 [chromium] › tests/e2e/i18n.spec.ts:78:3 › build provenance › the footer links the commit the site was built from (480ms)
+  ✓    4 [chromium] › tests/e2e/i18n.spec.ts:16:3 › languages › the document declares its language and its alternates (512ms)
+  ✓    5 [chromium] › tests/e2e/labs.spec.ts:24:3 › labs › carries the image disclaimer (760ms)
+  ✓    6 [chromium] › tests/e2e/labs.spec.ts:14:3 › labs › the index links to the flapping airplane lab (877ms)
+  ✓    7 [chromium] › tests/e2e/i18n.spec.ts:25:3 › languages › switching language changes the page language and is remembered (1.2s)
+  ✓    8 [chromium] › tests/e2e/i18n.spec.ts:68:3 › languages from the browser › suggests the reader language when the page exists in it (552ms)
+  ✓    9 [chromium] › tests/e2e/labs.spec.ts:31:3 › the flipbook › loads every drawing from this origin (738ms)
+  ✓   10 [chromium] › tests/e2e/labs.spec.ts:45:3 › the flipbook › starts paused under reduced motion with every control enabled (788ms)
+  ✓   11 [chromium] › tests/e2e/labs.spec.ts:53:3 › the flipbook › steps one drawing at a time and names the file (1.1s)
+  ✓   12 [chromium] › tests/e2e/labs.spec.ts:66:3 › the flipbook › plays, pauses and remembers the choice (1.1s)
+  ✓   13 [chromium] › tests/e2e/labs.spec.ts:77:3 › the flipbook › switches drawing technique and keeps it across a reload (1.5s)
+  ✓   14 [chromium] › tests/e2e/labs.spec.ts:98:3 › the flipbook › the CSS technique holds the chosen drawing while paused (883ms)
+  ✓   15 [chromium] › tests/e2e/labs.spec.ts:109:3 › the flipbook › the climb slider tilts the airplane like the original (717ms)
+  ✓   16 [chromium] › tests/e2e/labs.spec.ts:115:3 › the flipbook › speaks Spanish under /es/ (610ms)
+  -   17 [chromium] › tests/e2e/live.spec.ts:40:3 › live statistics switched off › no live markup and no requests anywhere
+  ✓   18 [chromium] › tests/e2e/live.spec.ts:54:3 › live statistics switched on › the footer shows live numbers from a read-only summary (303ms)
+  ✓   19 [chromium] › tests/e2e/live.spec.ts:72:3 › live statistics switched on › automated browsers never count a visit (302ms)
+  ✓   20 [chromium] › tests/e2e/live.spec.ts:82:3 › live statistics switched on › an unreachable backend leaves the page exactly as it was (285ms)
+  ✓   21 [chromium] › tests/e2e/live.spec.ts:89:3 › live statistics switched on › a permanent failure trips the breaker for every later page (909ms)
+  ✓   22 [chromium] › tests/e2e/live.spec.ts:104:3 › live statistics switched on › /live/ renders totals and the busiest pages, dropping unsafe paths (408ms)
+  ✓   23 [chromium] › tests/e2e/live.spec.ts:130:3 › live statistics switched on › /live/ shows an empty state for a quiet day (291ms)
+  ✓   24 [chromium] › tests/e2e/live.spec.ts:120:3 › live statistics switched on › /live/ says so, calmly, when the backend is gone (322ms)
+  ✓   25 [chromium] › tests/e2e/narration.spec.ts:17:3 › narration › a narrated post offers a native player that streams its recording inline (571ms)
+  ✓   26 [chromium] › tests/e2e/narration.spec.ts:42:3 › narration › a post without the badge has no player (412ms)
+  ✓   27 [chromium] › tests/e2e/narration.spec.ts:48:3 › narration › the listening speed is remembered across visits (752ms)
+  ✓   28 [chromium] › tests/e2e/site.spec.ts:6:3 › home page › shows the hero and the latest posts (331ms)
+  ✓   29 [chromium] › tests/e2e/site.spec.ts:17:3 › home page › navigates from a post card to the post (584ms)
+  ✓   30 [chromium] › tests/e2e/site.spec.ts:32:3 › header navigation › marks the current section with aria-current (316ms)
+  ✓   31 [chromium] › tests/e2e/site.spec.ts:38:3 › header navigation › reaches every section from the header (1.4s)
+  ✓   32 [chromium] › tests/e2e/site.spec.ts:57:3 › date-stamped URLs › two posts share a title but not a URL, newest first on the tag page (342ms)
+  ✓   33 [chromium] › tests/e2e/site.spec.ts:81:3 › series › a middle episode links to its neighbours (487ms)
+  ✓   34 [chromium] › tests/e2e/site.spec.ts:67:3 › series › series page lists episodes in ascending order (276ms)
+  ✓   35 [chromium] › tests/e2e/site.spec.ts:91:3 › theming › the picker applies a theme and it survives a reload (685ms)
+  ✓   36 [chromium] › tests/e2e/site.spec.ts:105:3 › theming › system follows the OS colour scheme (400ms)
+  ✓   37 [chromium] › tests/e2e/site.spec.ts:124:3 › font › the handwriting font loads and survives a reload (888ms)
+  ✓   38 [chromium] › tests/e2e/site.spec.ts:146:3 › font › switching back restores the standard font (706ms)
+  ✓   39 [chromium] › tests/e2e/site.spec.ts:117:3 › font › starts with the standard font (370ms)
+  ✓   40 [chromium] › tests/e2e/site.spec.ts:156:3 › font › the font and the theme are independent choices (687ms)
+  ✓   41 [chromium] › tests/e2e/site.spec.ts:168:3 › resilience and accessibility › unknown paths return the 404 page with a 404 status (368ms)
+  ✓   42 [chromium] › tests/e2e/site.spec.ts:174:3 › resilience and accessibility › the skip link jumps to the main content (406ms)
+  ✓   43 [chromium] › tests/e2e/site.spec.ts:184:3 › resilience and accessibility › every page advertises the Atom feed (297ms)
+  ✓   44 [chromium] › tests/e2e/site.spec.ts:193:3 › own origin only › pages load nothing from any other origin (742ms)
+  ✓   45 [firefox] › tests/e2e/i18n.spec.ts:16:3 › languages › the document declares its language and its alternates (1.8s)
+  ✓   46 [firefox] › tests/e2e/i18n.spec.ts:25:3 › languages › switching language changes the page language and is remembered (2.2s)
+  ✓   47 [firefox] › tests/e2e/i18n.spec.ts:44:3 › languages › a reader already in their language sees no suggestion (800ms)
+  ✓   48 [firefox] › tests/e2e/i18n.spec.ts:49:3 › languages › the localized home page links its own sections (1.9s)
+  ✓   49 [firefox] › tests/e2e/i18n.spec.ts:68:3 › languages from the browser › suggests the reader language when the page exists in it (1.4s)
+  ✓   50 [firefox] › tests/e2e/i18n.spec.ts:78:3 › build provenance › the footer links the commit the site was built from (1.2s)
+  ✓   51 [firefox] › tests/e2e/labs.spec.ts:14:3 › labs › the index links to the flapping airplane lab (1.3s)
+  ✓   52 [firefox] › tests/e2e/labs.spec.ts:24:3 › labs › carries the image disclaimer (947ms)
+  ✓   53 [firefox] › tests/e2e/labs.spec.ts:31:3 › the flipbook › loads every drawing from this origin (467ms)
+  ✓   54 [firefox] › tests/e2e/labs.spec.ts:45:3 › the flipbook › starts paused under reduced motion with every control enabled (789ms)
+  ✓   55 [firefox] › tests/e2e/labs.spec.ts:53:3 › the flipbook › steps one drawing at a time and names the file (1.1s)
+  ✓   56 [firefox] › tests/e2e/labs.spec.ts:66:3 › the flipbook › plays, pauses and remembers the choice (957ms)
+  ✓   57 [firefox] › tests/e2e/labs.spec.ts:77:3 › the flipbook › switches drawing technique and keeps it across a reload (1.5s)
+  ✓   58 [firefox] › tests/e2e/labs.spec.ts:98:3 › the flipbook › the CSS technique holds the chosen drawing while paused (1.3s)
+  ✓   59 [firefox] › tests/e2e/labs.spec.ts:109:3 › the flipbook › the climb slider tilts the airplane like the original (749ms)
+  ✓   60 [firefox] › tests/e2e/labs.spec.ts:115:3 › the flipbook › speaks Spanish under /es/ (898ms)
+  -   61 [firefox] › tests/e2e/live.spec.ts:40:3 › live statistics switched off › no live markup and no requests anywhere
+  ✓   62 [firefox] › tests/e2e/live.spec.ts:54:3 › live statistics switched on › the footer shows live numbers from a read-only summary (639ms)
+  ✓   63 [firefox] › tests/e2e/live.spec.ts:72:3 › live statistics switched on › automated browsers never count a visit (584ms)
+  ✓   64 [firefox] › tests/e2e/live.spec.ts:82:3 › live statistics switched on › an unreachable backend leaves the page exactly as it was (510ms)
+  ✓   65 [firefox] › tests/e2e/live.spec.ts:89:3 › live statistics switched on › a permanent failure trips the breaker for every later page (1.1s)
+  ✓   66 [firefox] › tests/e2e/live.spec.ts:104:3 › live statistics switched on › /live/ renders totals and the busiest pages, dropping unsafe paths (506ms)
+  ✓   67 [firefox] › tests/e2e/live.spec.ts:120:3 › live statistics switched on › /live/ says so, calmly, when the backend is gone (494ms)
+  ✓   68 [firefox] › tests/e2e/live.spec.ts:130:3 › live statistics switched on › /live/ shows an empty state for a quiet day (475ms)
+  ✓   69 [firefox] › tests/e2e/narration.spec.ts:17:3 › narration › a narrated post offers a native player that streams its recording inline (860ms)
+  ✓   70 [firefox] › tests/e2e/narration.spec.ts:42:3 › narration › a post without the badge has no player (690ms)
+  ✓   71 [firefox] › tests/e2e/narration.spec.ts:48:3 › narration › the listening speed is remembered across visits (1.2s)
+  ✓   72 [firefox] › tests/e2e/site.spec.ts:6:3 › home page › shows the hero and the latest posts (586ms)
+  ✓   73 [firefox] › tests/e2e/site.spec.ts:17:3 › home page › navigates from a post card to the post (749ms)
+  ✓   74 [firefox] › tests/e2e/site.spec.ts:32:3 › header navigation › marks the current section with aria-current (603ms)
+  ✓   75 [firefox] › tests/e2e/site.spec.ts:38:3 › header navigation › reaches every section from the header (1.8s)
+  ✓   76 [firefox] › tests/e2e/site.spec.ts:57:3 › date-stamped URLs › two posts share a title but not a URL, newest first on the tag page (505ms)
+  ✓   77 [firefox] › tests/e2e/site.spec.ts:67:3 › series › series page lists episodes in ascending order (708ms)
+  ✓   78 [firefox] › tests/e2e/site.spec.ts:81:3 › series › a middle episode links to its neighbours (611ms)
+  ✓   79 [firefox] › tests/e2e/site.spec.ts:91:3 › theming › the picker applies a theme and it survives a reload (679ms)
+  ✓   80 [firefox] › tests/e2e/site.spec.ts:105:3 › theming › system follows the OS colour scheme (614ms)
+  ✓   81 [firefox] › tests/e2e/site.spec.ts:117:3 › font › starts with the standard font (563ms)
+  ✓   82 [firefox] › tests/e2e/site.spec.ts:124:3 › font › the handwriting font loads and survives a reload (839ms)
+  ✓   83 [firefox] › tests/e2e/site.spec.ts:146:3 › font › switching back restores the standard font (680ms)
+  ✓   84 [firefox] › tests/e2e/site.spec.ts:156:3 › font › the font and the theme are independent choices (717ms)
+  ✓   85 [firefox] › tests/e2e/site.spec.ts:168:3 › resilience and accessibility › unknown paths return the 404 page with a 404 status (492ms)
+  ✓   86 [firefox] › tests/e2e/site.spec.ts:174:3 › resilience and accessibility › the skip link jumps to the main content (584ms)
+  ✓   87 [firefox] › tests/e2e/site.spec.ts:184:3 › resilience and accessibility › every page advertises the Atom feed (580ms)
+  ✓   88 [firefox] › tests/e2e/site.spec.ts:193:3 › own origin only › pages load nothing from any other origin (1.1s)
+  ✓   89 [webkit] › tests/e2e/i18n.spec.ts:25:3 › languages › switching language changes the page language and is remembered (1.5s)
+  ✓   90 [webkit] › tests/e2e/i18n.spec.ts:44:3 › languages › a reader already in their language sees no suggestion (564ms)
+  ✓   91 [webkit] › tests/e2e/i18n.spec.ts:16:3 › languages › the document declares its language and its alternates (605ms)
+  ✓   92 [webkit] › tests/e2e/i18n.spec.ts:49:3 › languages › the localized home page links its own sections (715ms)
+  ✓   93 [webkit] › tests/e2e/i18n.spec.ts:68:3 › languages from the browser › suggests the reader language when the page exists in it (595ms)
+  ✓   94 [webkit] › tests/e2e/i18n.spec.ts:78:3 › build provenance › the footer links the commit the site was built from (569ms)
+  ✓   95 [webkit] › tests/e2e/labs.spec.ts:14:3 › labs › the index links to the flapping airplane lab (1.3s)
+  ✓   96 [webkit] › tests/e2e/labs.spec.ts:24:3 › labs › carries the image disclaimer (948ms)
+  ✓   97 [webkit] › tests/e2e/labs.spec.ts:31:3 › the flipbook › loads every drawing from this origin (1.2s)
+  ✓   98 [webkit] › tests/e2e/labs.spec.ts:45:3 › the flipbook › starts paused under reduced motion with every control enabled (1.2s)
+  ✓   99 [webkit] › tests/e2e/labs.spec.ts:53:3 › the flipbook › steps one drawing at a time and names the file (2.5s)
+  ✓  100 [webkit] › tests/e2e/labs.spec.ts:66:3 › the flipbook › plays, pauses and remembers the choice (2.4s)
+  ✓  101 [webkit] › tests/e2e/labs.spec.ts:77:3 › the flipbook › switches drawing technique and keeps it across a reload (3.6s)
+  ✓  102 [webkit] › tests/e2e/labs.spec.ts:98:3 › the flipbook › the CSS technique holds the chosen drawing while paused (1.4s)
+  ✓  103 [webkit] › tests/e2e/labs.spec.ts:109:3 › the flipbook › the climb slider tilts the airplane like the original (868ms)
+  ✓  104 [webkit] › tests/e2e/labs.spec.ts:115:3 › the flipbook › speaks Spanish under /es/ (954ms)
+  -  105 [webkit] › tests/e2e/live.spec.ts:40:3 › live statistics switched off › no live markup and no requests anywhere
+  ✓  106 [webkit] › tests/e2e/live.spec.ts:54:3 › live statistics switched on › the footer shows live numbers from a read-only summary (437ms)
+  ✓  107 [webkit] › tests/e2e/live.spec.ts:72:3 › live statistics switched on › automated browsers never count a visit (488ms)
+  ✓  108 [webkit] › tests/e2e/live.spec.ts:82:3 › live statistics switched on › an unreachable backend leaves the page exactly as it was (479ms)
+  ✓  109 [webkit] › tests/e2e/live.spec.ts:89:3 › live statistics switched on › a permanent failure trips the breaker for every later page (979ms)
+  ✓  110 [webkit] › tests/e2e/live.spec.ts:104:3 › live statistics switched on › /live/ renders totals and the busiest pages, dropping unsafe paths (460ms)
+  ✓  111 [webkit] › tests/e2e/live.spec.ts:120:3 › live statistics switched on › /live/ says so, calmly, when the backend is gone (396ms)
+  ✓  112 [webkit] › tests/e2e/live.spec.ts:130:3 › live statistics switched on › /live/ shows an empty state for a quiet day (380ms)
+  ✓  113 [webkit] › tests/e2e/narration.spec.ts:17:3 › narration › a narrated post offers a native player that streams its recording inline (913ms)
+  ✓  114 [webkit] › tests/e2e/narration.spec.ts:42:3 › narration › a post without the badge has no player (479ms)
+  ✓  115 [webkit] › tests/e2e/narration.spec.ts:48:3 › narration › the listening speed is remembered across visits (1.2s)
+  ✓  116 [webkit] › tests/e2e/site.spec.ts:6:3 › home page › shows the hero and the latest posts (381ms)
+  ✓  117 [webkit] › tests/e2e/site.spec.ts:17:3 › home page › navigates from a post card to the post (613ms)
+  ✓  118 [webkit] › tests/e2e/site.spec.ts:32:3 › header navigation › marks the current section with aria-current (443ms)
+  ✓  119 [webkit] › tests/e2e/site.spec.ts:38:3 › header navigation › reaches every section from the header (1.6s)
+  ✓  120 [webkit] › tests/e2e/site.spec.ts:57:3 › date-stamped URLs › two posts share a title but not a URL, newest first on the tag page (451ms)
+  ✓  121 [webkit] › tests/e2e/site.spec.ts:67:3 › series › series page lists episodes in ascending order (424ms)
+  ✓  122 [webkit] › tests/e2e/site.spec.ts:81:3 › series › a middle episode links to its neighbours (428ms)
+  ✓  123 [webkit] › tests/e2e/site.spec.ts:91:3 › theming › the picker applies a theme and it survives a reload (524ms)
+  ✓  124 [webkit] › tests/e2e/site.spec.ts:105:3 › theming › system follows the OS colour scheme (554ms)
+  ✓  125 [webkit] › tests/e2e/site.spec.ts:117:3 › font › starts with the standard font (458ms)
+  ✓  126 [webkit] › tests/e2e/site.spec.ts:124:3 › font › the handwriting font loads and survives a reload (739ms)
+  ✓  127 [webkit] › tests/e2e/site.spec.ts:146:3 › font › switching back restores the standard font (540ms)
+  ✓  128 [webkit] › tests/e2e/site.spec.ts:156:3 › font › the font and the theme are independent choices (618ms)
+  ✓  129 [webkit] › tests/e2e/site.spec.ts:168:3 › resilience and accessibility › unknown paths return the 404 page with a 404 status (365ms)
+  ✓  130 [webkit] › tests/e2e/site.spec.ts:174:3 › resilience and accessibility › the skip link jumps to the main content (428ms)
+  ✓  131 [webkit] › tests/e2e/site.spec.ts:184:3 › resilience and accessibility › every page advertises the Atom feed (371ms)
+  ✓  132 [webkit] › tests/e2e/site.spec.ts:193:3 › own origin only › pages load nothing from any other origin (1.0s)
+  ✓  133 [mobile-chrome] › tests/e2e/i18n.spec.ts:25:3 › languages › switching language changes the page language and is remembered (827ms)
+  ✓  134 [mobile-chrome] › tests/e2e/i18n.spec.ts:44:3 › languages › a reader already in their language sees no suggestion (448ms)
+  ✓  135 [mobile-chrome] › tests/e2e/i18n.spec.ts:49:3 › languages › the localized home page links its own sections (769ms)
+  ✓  136 [mobile-chrome] › tests/e2e/i18n.spec.ts:16:3 › languages › the document declares its language and its alternates (489ms)
+  ✓  137 [mobile-chrome] › tests/e2e/i18n.spec.ts:68:3 › languages from the browser › suggests the reader language when the page exists in it (458ms)
+  ✓  138 [mobile-chrome] › tests/e2e/i18n.spec.ts:78:3 › build provenance › the footer links the commit the site was built from (484ms)
+  ✓  139 [mobile-chrome] › tests/e2e/labs.spec.ts:14:3 › labs › the index links to the flapping airplane lab (680ms)
+  ✓  140 [mobile-chrome] › tests/e2e/labs.spec.ts:31:3 › the flipbook › loads every drawing from this origin (630ms)
+  ✓  141 [mobile-chrome] › tests/e2e/labs.spec.ts:45:3 › the flipbook › starts paused under reduced motion with every control enabled (693ms)
+  ✓  142 [mobile-chrome] › tests/e2e/labs.spec.ts:53:3 › the flipbook › steps one drawing at a time and names the file (2.1s)
+  ✓  143 [mobile-chrome] › tests/e2e/labs.spec.ts:66:3 › the flipbook › plays, pauses and remembers the choice (1.8s)
+  ✓  144 [mobile-chrome] › tests/e2e/labs.spec.ts:77:3 › the flipbook › switches drawing technique and keeps it across a reload (2.4s)
+  ✓  145 [mobile-chrome] › tests/e2e/labs.spec.ts:98:3 › the flipbook › the CSS technique holds the chosen drawing while paused (1.7s)
+  ✓  146 [mobile-chrome] › tests/e2e/labs.spec.ts:24:3 › labs › carries the image disclaimer (553ms)
+  ✓  147 [mobile-chrome] › tests/e2e/labs.spec.ts:109:3 › the flipbook › the climb slider tilts the airplane like the original (593ms)
+  ✓  148 [mobile-chrome] › tests/e2e/labs.spec.ts:115:3 › the flipbook › speaks Spanish under /es/ (555ms)
+  -  149 [mobile-chrome] › tests/e2e/live.spec.ts:40:3 › live statistics switched off › no live markup and no requests anywhere
+  ✓  150 [mobile-chrome] › tests/e2e/live.spec.ts:54:3 › live statistics switched on › the footer shows live numbers from a read-only summary (275ms)
+  ✓  151 [mobile-chrome] › tests/e2e/live.spec.ts:72:3 › live statistics switched on › automated browsers never count a visit (208ms)
+  ✓  152 [mobile-chrome] › tests/e2e/live.spec.ts:82:3 › live statistics switched on › an unreachable backend leaves the page exactly as it was (186ms)
+  ✓  153 [mobile-chrome] › tests/e2e/live.spec.ts:89:3 › live statistics switched on › a permanent failure trips the breaker for every later page (846ms)
+  ✓  154 [mobile-chrome] › tests/e2e/live.spec.ts:104:3 › live statistics switched on › /live/ renders totals and the busiest pages, dropping unsafe paths (174ms)
+  ✓  155 [mobile-chrome] › tests/e2e/live.spec.ts:120:3 › live statistics switched on › /live/ says so, calmly, when the backend is gone (179ms)
+  ✓  156 [mobile-chrome] › tests/e2e/live.spec.ts:130:3 › live statistics switched on › /live/ shows an empty state for a quiet day (159ms)
+  ✓  157 [mobile-chrome] › tests/e2e/narration.spec.ts:17:3 › narration › a narrated post offers a native player that streams its recording inline (282ms)
+  ✓  158 [mobile-chrome] › tests/e2e/narration.spec.ts:42:3 › narration › a post without the badge has no player (195ms)
+  ✓  159 [mobile-chrome] › tests/e2e/narration.spec.ts:48:3 › narration › the listening speed is remembered across visits (312ms)
+  ✓  160 [mobile-chrome] › tests/e2e/site.spec.ts:6:3 › home page › shows the hero and the latest posts (187ms)
+  ✓  161 [mobile-chrome] › tests/e2e/site.spec.ts:17:3 › home page › navigates from a post card to the post (384ms)
+  ✓  162 [mobile-chrome] › tests/e2e/site.spec.ts:32:3 › header navigation › marks the current section with aria-current (253ms)
+  ✓  163 [mobile-chrome] › tests/e2e/site.spec.ts:38:3 › header navigation › reaches every section from the header (1.4s)
+  ✓  164 [mobile-chrome] › tests/e2e/site.spec.ts:57:3 › date-stamped URLs › two posts share a title but not a URL, newest first on the tag page (349ms)
+  ✓  165 [mobile-chrome] › tests/e2e/site.spec.ts:67:3 › series › series page lists episodes in ascending order (375ms)
+  ✓  166 [mobile-chrome] › tests/e2e/site.spec.ts:81:3 › series › a middle episode links to its neighbours (332ms)
+  ✓  167 [mobile-chrome] › tests/e2e/site.spec.ts:91:3 › theming › the picker applies a theme and it survives a reload (593ms)
+  ✓  168 [mobile-chrome] › tests/e2e/site.spec.ts:105:3 › theming › system follows the OS colour scheme (449ms)
+  ✓  169 [mobile-chrome] › tests/e2e/site.spec.ts:117:3 › font › starts with the standard font (432ms)
+  ✓  170 [mobile-chrome] › tests/e2e/site.spec.ts:124:3 › font › the handwriting font loads and survives a reload (884ms)
+  ✓  171 [mobile-chrome] › tests/e2e/site.spec.ts:146:3 › font › switching back restores the standard font (616ms)
+  ✓  172 [mobile-chrome] › tests/e2e/site.spec.ts:156:3 › font › the font and the theme are independent choices (674ms)
+  ✓  173 [mobile-chrome] › tests/e2e/site.spec.ts:168:3 › resilience and accessibility › unknown paths return the 404 page with a 404 status (373ms)
+  ✓  174 [mobile-chrome] › tests/e2e/site.spec.ts:174:3 › resilience and accessibility › the skip link jumps to the main content (373ms)
+  ✓  175 [mobile-chrome] › tests/e2e/site.spec.ts:184:3 › resilience and accessibility › every page advertises the Atom feed (286ms)
+  ✓  176 [mobile-chrome] › tests/e2e/site.spec.ts:193:3 › own origin only › pages load nothing from any other origin (586ms)
+
+  4 skipped
+  172 passed (21.9s)
+[14:24:18] end-to-end tests complete
+[09:24:18] 8/8 export repository dump
+[09:24:36] all checks passed ✔
+
+real	1m43.177s
+user	1m3.328s
+sys	0m21.346s
 kushal@fedora:~/src/ts/kphoto$ 
