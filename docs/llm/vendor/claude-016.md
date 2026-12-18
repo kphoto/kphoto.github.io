@@ -2,7 +2,9 @@
 15
 
 I know typescript 7.1 IS stable now 
-so lets update everything   
+so lets update everything to the latest stable 
+everything 
+including the pinned stuff 
 lets take that as well 
 please review all the project files thoroughly and come up with a perfect solution 
 the dump and the terminal text files in the project are up to date as well. 
