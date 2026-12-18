@@ -59,3 +59,8 @@ on the Actions runner, regardless of Node version or what else is
 installed. The first run on a machine needs the npm registry (it already
 needed it for Yarn itself). Upgrading corepack is a one-line change in
 `lib.sh`, kept current like any other pin.
+
+## Amendment (2026-12-18)
+
+`KPHOTO_COREPACK_VERSION` is 0.37.0. The cache directory name carries the
+version, so the new corepack installs once per machine on the next run.

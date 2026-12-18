@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 
-KPHOTO_COREPACK_VERSION=0.36.0
+KPHOTO_COREPACK_VERSION=0.37.0
 export COREPACK_ENABLE_DOWNLOAD_PROMPT=0
 
 log() { printf '\033[1;34m[%s]\033[0m %s\n' "$(date +%H:%M:%S)" "$*"; }

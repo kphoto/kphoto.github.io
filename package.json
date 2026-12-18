@@ -5,7 +5,7 @@
   "description": "A demonstration of what is possible with TypeScript 7 and the modern web — a zero-runtime-dependency static blog.",
   "license": "AGPL-3.0-or-later",
   "type": "module",
-  "packageManager": "yarn@4.18.1",
+  "packageManager": "yarn@4.19.0",
   "engines": {
     "node": ">=24"
   },
@@ -14,7 +14,6 @@
     "build": "vite build",
     "preview": "vite preview",
     "typecheck": "node node_modules/typescript-native/bin/tsc --noEmit",
-    "typecheck:next": "node node_modules/typescript-native-next/bin/tsc --noEmit",
     "lint": "eslint . --max-warnings 0",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
@@ -25,18 +24,17 @@
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
-    "@playwright/test": "1.65.1",
-    "@types/node": "26.6.6",
-    "@vitest/coverage-v8": "5.1.0",
-    "eslint": "10.15.0",
-    "eslint-config-prettier": "10.1.8",
+    "@playwright/test": "1.66.1",
+    "@types/node": "26.6.12",
+    "@vitest/coverage-v8": "5.1.2",
+    "eslint": "10.17.0",
+    "eslint-config-prettier": "10.2.0",
     "jiti": "2.7.0",
-    "prettier": "3.10.1",
+    "prettier": "3.10.3",
     "typescript": "npm:@typescript/typescript6@6.0.2",
-    "typescript-eslint": "8.72.2",
-    "typescript-native": "npm:typescript@7.0.2",
-    "typescript-native-next": "npm:typescript@7.1.0-dev.20261114.1",
-    "vite": "8.3.8",
-    "vitest": "5.1.0"
+    "typescript-eslint": "8.76.0",
+    "typescript-native": "npm:typescript@7.1.2",
+    "vite": "8.4.4",
+    "vitest": "5.1.2"
   }
 }

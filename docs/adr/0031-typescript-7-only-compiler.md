@@ -35,3 +35,9 @@ Every compile, type-check and editor diagnostic is TypeScript 7. When
 typescript-eslint supports TypeScript 7.1's API, replace the
 `typescript` alias with `typescript@7.1.x`, drop `typescript-native`, and
 supersede this ADR.
+
+## Amendment (2026-12-18)
+
+`typescript-native` is `npm:typescript@7.1.2` (ADR 0043). typescript-eslint
+8.76.0 still needs the 6.0 facade; its experimental TypeScript 7.1 backend
+was evaluated and not adopted (ADR 0044).

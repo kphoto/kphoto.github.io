@@ -49,3 +49,8 @@ Node 25+ no longer bundles corepack, so "provided by corepack" now means a
 corepack version pinned in `scripts/lib.sh` and installed by the scripts
 into the user cache (ADR 0039). `sudo corepack enable` is no longer needed
 on any machine.
+
+## Amendment (2026-12-18)
+
+A release younger than 72 hours may be taken on request through an
+exact-version entry in `npmPreapprovedPackages` (ADR 0045). Yarn is 4.19.0.

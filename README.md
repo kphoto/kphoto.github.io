@@ -91,8 +91,7 @@ these same scripts, so local and CI behaviour cannot drift.
 | `./scripts/dev.sh`                | Dev server; every route renders live from `content/`      |
 | `./scripts/format.sh`             | Prettier write mode (`--check` to verify only)            |
 | `./scripts/lint.sh`               | ESLint, type-aware rules, zero warnings allowed           |
-| `./scripts/typecheck.sh`          | `tsc --noEmit` with the TypeScript 7 native compiler      |
-| `./scripts/typecheck-next.sh`     | Same with the pinned TypeScript 7.1 preview               |
+| `./scripts/typecheck.sh`          | `tsc --noEmit` with the TypeScript 7.1 native compiler    |
 | `./scripts/test-unit.sh`          | Vitest unit suite with V8 coverage                        |
 | `./scripts/build.sh`              | Static build into `dist/` (pages + feed + sitemap)        |
 | `./scripts/test-e2e.sh`           | Playwright suite against a preview of `dist/`             |
@@ -277,30 +276,39 @@ and every non-obvious decision has an ADR in [docs/adr/](docs/adr/).
 
 | Tool                         | Version                                           | Role                                             |
 | ---------------------------- | ------------------------------------------------- | ------------------------------------------------ |
-| TypeScript (native compiler) | 7.0.2                                             | Every type-check and the editor                  |
-| TypeScript 7.1 preview gate  | 7.1.0-dev.20261114.1                              | Second type-check so 7.1 never surprises us      |
+| TypeScript (native compiler) | 7.1.2                                             | Every type-check and the editor                  |
 | `@typescript/typescript6`    | 6.0.2                                             | API facade for typescript-eslint only            |
-| Vite                         | 8.3.8                                             | Dev server, bundler (Rolldown), SSG plugin host  |
-| Vitest + coverage-v8         | 5.1.0                                             | Unit tests with V8 coverage                      |
-| Playwright                   | 1.65.1                                            | E2E in the `v1.65.1-noble` image                 |
-| ESLint + typescript-eslint   | 10.15.0 / 8.72.2                                  | Strict type-checked linting, zero warnings       |
-| Prettier                     | 3.10.1                                            | Formatting                                       |
-| Yarn                         | 4.18.1                                            | Package manager, 72-hour minimal-age gate        |
-| corepack                     | 0.36.0                                            | Pinned in `scripts/lib.sh`, runs the pinned Yarn |
+| Vite                         | 8.4.4                                             | Dev server, bundler (Rolldown), SSG plugin host  |
+| Vitest + coverage-v8         | 5.1.2                                             | Unit tests with V8 coverage                      |
+| Playwright                   | 1.66.1                                            | E2E in the `v1.66.1-noble` image                 |
+| ESLint + typescript-eslint   | 10.17.0 / 8.76.0                                  | Strict type-checked linting, zero warnings       |
+| Prettier                     | 3.10.3                                            | Formatting                                       |
+| Yarn                         | 4.19.0                                            | Package manager, 72-hour minimal-age gate        |
+| corepack                     | 0.37.0                                            | Pinned in `scripts/lib.sh`, runs the pinned Yarn |
 | Node                         | 26 LTS in CI (`.node-version`), ≥ 24              | Build runtime only                               |
 | GitHub Actions               | checkout v7, setup-node v7, cache v6, Pages v6/v5 | CI and deployment                                |
 
-typescript-eslint cannot load TypeScript 7 until 7.1's API ships, so the
-package named `typescript` is the official `@typescript/typescript6` facade,
-used by the linter alone
-([ADR 0031](docs/adr/0031-typescript-7-only-compiler.md)). The 7.1 gate pins
-the newest 7.1 pre-release — milestone or nightly — past the quarantine
-([ADR 0032](docs/adr/0032-explicit-ts-extensions-and-7-1-gate.md)). VS Code:
+TypeScript 7.1 is stable, so it is the one compiler and the 7.1 preview
+gate is gone ([ADR 0043](docs/adr/0043-typescript-7-1-compiler-and-retired-preview-gate.md)).
+typescript-eslint still requires the classic API (`typescript <6.1.0`), so
+the package named `typescript` is the official `@typescript/typescript6`
+facade, used by the linter alone
+([ADR 0031](docs/adr/0031-typescript-7-only-compiler.md)). Its experimental
+TypeScript 7.1 backend passes every rule here but still loads the facade and
+lints about 1.6× slower, so it stays off
+([ADR 0044](docs/adr/0044-lint-keeps-the-typescript-6-facade.md)). VS Code:
 install the recommended _TypeScript (Native Preview)_ extension.
 
 Dependencies are exact-pinned and `yarn.lock` is committed. "Latest" means
 latest that has been public for 72 hours
-([ADR 0014](docs/adr/0014-yarn-and-dependency-policy.md)). To upgrade:
+([ADR 0014](docs/adr/0014-yarn-and-dependency-policy.md)). A newer release
+can be taken on purpose with an exact-version entry in
+`npmPreapprovedPackages` in `.yarnrc.yml` — today TypeScript 7.1.2 and
+Playwright 1.66.1, both published 2026-12-17. The unit suite rejects any
+entry that is not one exact version of a pinned package, and entries are
+dropped once they pass 72 hours
+([ADR 0045](docs/adr/0045-exact-version-quarantine-preapprovals.md)). To
+upgrade:
 
 ```bash
 npx npm-check-updates          # respects npmMinimalAgeGate from .yarnrc.yml
@@ -308,8 +316,7 @@ yarn up <package>@<version>    # one deliberate bump at a time
 ./check.sh
 ```
 
-The `npm:` aliases (`typescript-native`, `typescript-native-next`,
-`typescript`) are not reported by npm-check-updates; check
+The `npm:` aliases (`typescript-native`, `typescript`) are not reported by npm-check-updates; check
 `npm view typescript dist-tags` by hand. When `@playwright/test` moves, the
 image tag and digest in `compose.yaml` and `.github/workflows/verify.yml`
 move with it. The digest is the manifest digest, not the image ID that
@@ -320,7 +327,7 @@ move with it. The digest is the manifest digest, not the image ID that
 
 Node 25 and later no longer ship corepack, and the Playwright image carries
 classic Yarn 1. The scripts therefore never rely on whatever `yarn` or
-`corepack` a machine has: `scripts/lib.sh` installs corepack 0.36.0 into
+`corepack` a machine has: `scripts/lib.sh` installs corepack 0.37.0 into
 `~/.cache/kphoto/` once, puts a `yarn` shim for the `packageManager` version
 first on `PATH`, and every script, CI step and container service goes
 through it ([ADR 0039](docs/adr/0039-yarn-without-bundled-corepack.md)).

@@ -84,6 +84,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Toolchain moved to the latest stable releases:
+  - TypeScript 7.1.2 is the compiler (`typescript-native`); the 7.1
+    preview gate, `typescript-native-next`, `yarn typecheck:next` and
+    `scripts/typecheck-next.sh` are removed and `check.sh` has eight steps
+    (ADR 0043, amending ADRs 0031 and 0032);
+  - Vite 8.4.4, Vitest and @vitest/coverage-v8 5.1.2, ESLint 10.17.0,
+    typescript-eslint 8.76.0, eslint-config-prettier 10.2.0, Prettier
+    3.10.3, @types/node 26.6.12, Playwright 1.66.1 (image
+    `v1.66.1-noble`, new digest), Yarn 4.19.0, corepack 0.37.0;
+    `yarn.lock` regenerated, so transitive dependencies are current too.
+- `.yarnrc.yml` preapproves TypeScript 7.1.2 and Playwright 1.66.1 by exact
+  version so they install inside the 72-hour gate; `src/versionSync.test.ts`
+  rejects stale or open-ended entries (ADR 0045, amending ADR 0014).
+- typescript-eslint's experimental TypeScript 7.1 lint backend was
+  evaluated and not adopted; the `@typescript/typescript6` facade stays
+  (ADR 0044).
 - Dependencies: Vite 8.3.8, Vitest and @vitest/coverage-v8 5.1.0, ESLint
   10.15.0, typescript-eslint 8.72.2, Prettier 3.10.1, @types/node 26.6.6.
   Playwright 1.65.1, with the `v1.65.1-noble` image pinned by digest in

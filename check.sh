@@ -14,34 +14,32 @@ for arg in "$@"; do
   esac
 done
 
-log "1/9 bootstrap"
+log "1/8 bootstrap"
 ./scripts/bootstrap.sh
-log "2/9 format check"
+log "2/8 format check"
 ./scripts/format.sh --check
-log "3/9 lint"
+log "3/8 lint"
 ./scripts/lint.sh
-log "4/9 typecheck (TypeScript 7)"
+log "4/8 typecheck (TypeScript 7.1)"
 ./scripts/typecheck.sh
-log "5/9 typecheck (TypeScript 7.1 preview)"
-./scripts/typecheck-next.sh
-log "6/9 unit tests"
+log "5/8 unit tests"
 ./scripts/test-unit.sh
-log "7/9 build"
+log "6/8 build"
 ./scripts/build.sh
 if (( RUN_E2E )); then
   if (( E2E_HOST )); then
-    log "8/9 end-to-end tests (host, --e2e-host)"
+    log "7/8 end-to-end tests (host, --e2e-host)"
     ./scripts/test-e2e.sh
   elif command -v "${CONTAINER_ENGINE:-podman}" >/dev/null 2>&1; then
-    log "8/9 end-to-end tests (container — see ADR 0017)"
+    log "7/8 end-to-end tests (container — see ADR 0017)"
     ./scripts/test-e2e-container.sh
   else
-    log "8/9 end-to-end tests (host — ${CONTAINER_ENGINE:-podman} not found)"
+    log "7/8 end-to-end tests (host — ${CONTAINER_ENGINE:-podman} not found)"
     ./scripts/test-e2e.sh
   fi
 else
-  log "8/9 end-to-end tests — skipped (--no-e2e)"
+  log "7/8 end-to-end tests — skipped (--no-e2e)"
 fi
-log "9/9 export repository dump"
+log "8/8 export repository dump"
 ./export.sh >/dev/null
 log "all checks passed ✔"

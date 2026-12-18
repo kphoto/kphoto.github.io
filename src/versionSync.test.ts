@@ -97,3 +97,37 @@ describe('node version (ADR 0041)', () => {
     }
   });
 });
+
+describe('quarantine preapprovals (ADR 0045)', () => {
+  const block =
+    /^npmPreapprovedPackages:\n((?: {2}- .+\n?)*)/m.exec(read('.yarnrc.yml'))?.[1] ?? '';
+  const entries = block
+    .split('\n')
+    .filter((line) => line !== '')
+    .map((line) => line.replace(/^ {2}- /, '').replace(/^'(.*)'$/, '$1'));
+
+  const pins = Object.entries(packageJson.devDependencies ?? {}).flatMap(([name, spec]) => {
+    const match = /^(?:npm:(.+)@)?(\d+\.\d+\.\d+)$/.exec(spec);
+    if (!match?.[2]) {
+      return [];
+    }
+    const words = [name, match[1] ?? name].flatMap((value) =>
+      value.replace(/^@/, '').split(/[/-]/),
+    );
+    return [{ version: match[2], words }];
+  });
+
+  it.each(entries)('%s names one exact version', (entry) => {
+    expect(entry).toMatch(/^[@\w*./-]+@\d+\.\d+\.\d+$/);
+  });
+
+  it.each(entries)('%s belongs to a pinned devDependency at that version', (entry) => {
+    const at = entry.lastIndexOf('@');
+    const name = entry.slice(0, at);
+    const version = entry.slice(at + 1);
+    const owner = pins.find(
+      (pin) => pin.version === version && pin.words.some((word) => name.includes(word)),
+    );
+    expect(owner, entry).toBeDefined();
+  });
+});
