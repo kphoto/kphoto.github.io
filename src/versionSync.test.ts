@@ -99,8 +99,8 @@ describe('node version (ADR 0041)', () => {
 });
 
 describe('quarantine preapprovals (ADR 0045)', () => {
-  const block =
-    /^npmPreapprovedPackages:\n((?: {2}- .+\n?)*)/m.exec(read('.yarnrc.yml'))?.[1] ?? '';
+  const yarnrc = read('.yarnrc.yml');
+  const block = /^npmPreapprovedPackages:\n((?: {2}- .+\n?)*)/m.exec(yarnrc)?.[1] ?? '';
   const entries = block
     .split('\n')
     .filter((line) => line !== '')
@@ -117,17 +117,25 @@ describe('quarantine preapprovals (ADR 0045)', () => {
     return [{ version: match[2], words }];
   });
 
-  it.each(entries)('%s names one exact version', (entry) => {
-    expect(entry).toMatch(/^[@\w*./-]+@\d+\.\d+\.\d+$/);
+  it('keeps the 72-hour minimal-age gate enabled', () => {
+    expect(yarnrc).toMatch(/^npmMinimalAgeGate: 4320$/m);
   });
 
-  it.each(entries)('%s belongs to a pinned devDependency at that version', (entry) => {
-    const at = entry.lastIndexOf('@');
-    const name = entry.slice(0, at);
-    const version = entry.slice(at + 1);
-    const owner = pins.find(
-      (pin) => pin.version === version && pin.words.some((word) => name.includes(word)),
-    );
-    expect(owner, entry).toBeDefined();
+  it('names one exact version for every preapproved entry', () => {
+    for (const entry of entries) {
+      expect(entry, entry).toMatch(/^[@\w*./-]+@\d+\.\d+\.\d+$/);
+    }
+  });
+
+  it('maps every preapproved entry to a pinned devDependency at that version', () => {
+    for (const entry of entries) {
+      const at = entry.lastIndexOf('@');
+      const name = entry.slice(0, at);
+      const version = entry.slice(at + 1);
+      const owner = pins.find(
+        (pin) => pin.version === version && pin.words.some((word) => name.includes(word)),
+      );
+      expect(owner, entry).toBeDefined();
+    }
   });
 });
