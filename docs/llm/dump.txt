@@ -7,7 +7,7 @@
 
 DUMP METADATA
 ═════════════════════════════════════════════════════════════════════════════════
-  Generated at   : 2026-12-24T14:40:32-05:00
+  Generated at   : 2026-12-24T14:51:10-05:00
   Generator      : export.sh
   Host           : fedora
   User           : kushal
@@ -17,10 +17,10 @@ REPOSITORY METADATA
 ═════════════════════════════════════════════════════════════════════════════════
   Repository root: /home/kushal/src/ts/kphoto
   Branch         : main
-  Commit (full)  : 3db9e761567434962d04f891cd8d09afad887cfd
-  Commit (short) : 3db9e76
-  Commit date    : 2026-12-18 09:27:05 -0500
-  Commit message : run scripts
+  Commit (full)  : b687fec61ef9ed16f3c784f6465d32d17b68f6e1
+  Commit (short) : b687fec
+  Commit date    : 2026-12-24 14:50:20 -0500
+  Commit message : add prompt
   Remote origin  : git@github.com:kphoto/kphoto.github.io.git
   Files included : 537
   Excluded path  : docs/llm/
@@ -32478,15 +32478,15 @@ kp-font-picker {
   File name:             versionSync.test.ts
   Relative path:         src/versionSync.test.ts
   Absolute path:         /home/kushal/src/ts/kphoto/src/versionSync.test.ts
-  Size:                  4.3 KiB (4470 bytes)
-  Last modified:         2026-12-18 09:04:42.000000000 -0500
+  Size:                  4.6 KiB (4725 bytes)
+  Last modified:         2026-12-24 14:50:15.219953680 -0500
   Permissions:           -rw-r--r--
   Owner:                 kushal:kushal
   Inode:                 107538736
   Hard links:            1
   MIME type:             text/javascript
-  SHA-256:               a239d60de8fa3b759fefe0575e020e9802dae07e69979bd51ada42702afd86b3
-  Last git commit:       700ff61 2026-12-18 09:22:31 -0500 add claude response
+  SHA-256:               8c3cb3881ad5156ecaac7a69c7bc4338484eb34d083f09cf3fee066ea1106fa9
+  Last git commit:       b687fec 2026-12-24 14:50:20 -0500 add prompt
 
 --- CONTENT ---
 import { readFileSync } from 'node:fs';
@@ -32590,8 +32590,8 @@ describe('node version (ADR 0041)', () => {
 });
 
 describe('quarantine preapprovals (ADR 0045)', () => {
-  const block =
-    /^npmPreapprovedPackages:\n((?: {2}- .+\n?)*)/m.exec(read('.yarnrc.yml'))?.[1] ?? '';
+  const yarnrc = read('.yarnrc.yml');
+  const block = /^npmPreapprovedPackages:\n((?: {2}- .+\n?)*)/m.exec(yarnrc)?.[1] ?? '';
   const entries = block
     .split('\n')
     .filter((line) => line !== '')
@@ -32608,18 +32608,26 @@ describe('quarantine preapprovals (ADR 0045)', () => {
     return [{ version: match[2], words }];
   });
 
-  it.each(entries)('%s names one exact version', (entry) => {
-    expect(entry).toMatch(/^[@\w*./-]+@\d+\.\d+\.\d+$/);
+  it('keeps the 72-hour minimal-age gate enabled', () => {
+    expect(yarnrc).toMatch(/^npmMinimalAgeGate: 4320$/m);
   });
 
-  it.each(entries)('%s belongs to a pinned devDependency at that version', (entry) => {
-    const at = entry.lastIndexOf('@');
-    const name = entry.slice(0, at);
-    const version = entry.slice(at + 1);
-    const owner = pins.find(
-      (pin) => pin.version === version && pin.words.some((word) => name.includes(word)),
-    );
-    expect(owner, entry).toBeDefined();
+  it('names one exact version for every preapproved entry', () => {
+    for (const entry of entries) {
+      expect(entry, entry).toMatch(/^[@\w*./-]+@\d+\.\d+\.\d+$/);
+    }
+  });
+
+  it('maps every preapproved entry to a pinned devDependency at that version', () => {
+    for (const entry of entries) {
+      const at = entry.lastIndexOf('@');
+      const name = entry.slice(0, at);
+      const version = entry.slice(at + 1);
+      const owner = pins.find(
+        (pin) => pin.version === version && pin.words.some((word) => name.includes(word)),
+      );
+      expect(owner, entry).toBeDefined();
+    }
   });
 });
 
@@ -33583,15 +33591,15 @@ export default defineConfig({
   File name:             .yarnrc.yml
   Relative path:         .yarnrc.yml
   Absolute path:         /home/kushal/src/ts/kphoto/.yarnrc.yml
-  Size:                  237 B (237 bytes)
-  Last modified:         2026-12-18 09:04:54.000000000 -0500
+  Size:                  75 B (75 bytes)
+  Last modified:         2026-12-24 14:47:26.305663262 -0500
   Permissions:           -rw-r--r--
   Owner:                 kushal:kushal
   Inode:                 107538718
   Hard links:            1
   MIME type:             text/plain
-  SHA-256:               a3af9e9f4dc381cc6768c272897953f7545f2d6d7f6922d7846a4147ec9f1e0f
-  Last git commit:       700ff61 2026-12-18 09:22:31 -0500 add claude response
+  SHA-256:               c882b02432e32c8bd5ca87f042216c6b7a194656d7d3f1d4b17351270b60438e
+  Last git commit:       6d64cb3 2026-12-24 14:47:29 -0500 add prompt
 
 --- CONTENT ---
 enableGlobalCache: true
@@ -33600,21 +33608,14 @@ nodeLinker: node-modules
 
 npmMinimalAgeGate: 4320
 
-npmPreapprovedPackages:
-  - typescript@7.1.2
-  - '@typescript/typescript-*@7.1.2'
-  - '@playwright/test@1.66.1'
-  - playwright@1.66.1
-  - playwright-core@1.66.1
-
 
 ################################################################################
 # DUMP SUMMARY
 ################################################################################
   Files dumped   : 537
-  Total size     : 582.0 MiB (610286852 bytes)
+  Total size     : 582.0 MiB (610286945 bytes)
   Output file    : /home/kushal/src/ts/kphoto/docs/llm/dump.txt
-  Completed at   : 2026-12-24T14:40:47-05:00
+  Completed at   : 2026-12-24T14:51:26-05:00
 ################################################################################
 # END OF DUMP
 ################################################################################
