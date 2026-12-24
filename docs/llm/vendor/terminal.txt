@@ -384,4 +384,106 @@ Running 176 tests using 8 workers
 real	1m14.029s
 user	0m41.244s
 sys	0m16.303s
+kushal@fedora:~/src/ts/kphoto$ cd ~/src/ts/kphoto/; time bash check.sh
+[14:47:34] 1/8 bootstrap
+[14:47:35] installing dependencies (yarn install --immutable)
+➤ YN0000: · Yarn 4.19.0
+➤ YN0000: ┌ Resolution step
+➤ YN0000: └ Completed
+➤ YN0000: ┌ Fetch step
+➤ YN0000: └ Completed
+➤ YN0000: ┌ Link step
+➤ YN0000: └ Completed
+➤ YN0000: · Done in 0s 270ms
+[14:47:35] bootstrap complete — try ./scripts/dev.sh
+[14:47:35] 2/8 format check
+[14:47:35] checking formatting (prettier --check)
+Checking formatting...
+All matched files use Prettier code style!
+[14:47:43] format complete
+[14:47:43] 3/8 lint
+[14:47:43] linting (eslint, zero warnings allowed)
+[14:47:48] lint complete
+[14:47:48] 4/8 typecheck (TypeScript 7.1)
+[14:47:48] type-checking with Version 7.1.2 (TypeScript 7 native compiler)
+[14:47:48] typecheck complete
+[14:47:48] 5/8 unit tests
+[14:47:48] running unit tests with coverage (vitest)
+
+ RUN  v5.1.2 /home/kushal/src/ts/kphoto
+      Coverage enabled with v8
+
+ ✓ src/ssg/git.test.ts (2 tests) 16ms
+ ✓ src/i18n/format.test.ts (10 tests) 42ms
+ ✓ src/client/themeInit.test.ts (15 tests) 26ms
+ ✓ src/client/narration.test.ts (27 tests) 17ms
+ ✓ src/client/livePoller.test.ts (23 tests) 19ms
+ ✓ src/lib/flipbook.test.ts (32 tests) 16ms
+ ✓ src/client/flipbookController.test.ts (17 tests) 12ms
+ ✓ src/client/liveStatsApi.test.ts (26 tests) 45ms
+ ✓ src/lib/dates.test.ts (11 tests) 21ms
+ ✓ src/i18n/messages/messages.test.ts (4 tests) 21ms
+ ✓ src/client/liveStats.test.ts (49 tests) 15ms
+ ✓ src/lib/contentNarration.test.ts (12 tests) 26ms
+ ✓ src/lib/content.test.ts (32 tests) 34ms
+ ✓ src/i18n/translator.test.ts (9 tests) 18ms
+ ✓ src/lib/narration.test.ts (18 tests) 11ms
+ ✓ src/components/components.test.ts (56 tests) 30ms
+ ❯ src/versionSync.test.ts (11 tests) 12ms
+   ✓ playwright image pins (ADR 0040) (4)
+     ✓ declares @playwright/test as an exact version 3ms
+     ✓ pins the image in compose.yaml by matching tag and digest 1ms
+     ✓ pins the image in .github/workflows/verify.yml by matching tag and digest 0ms
+     ✓ uses one and the same image everywhere 1ms
+   ✓ package manager provisioning (ADR 0039) (4)
+     ✓ pins yarn exactly in packageManager 0ms
+     ✓ pins corepack exactly in scripts/lib.sh 0ms
+     ✓ never relies on a corepack bundled with node 1ms
+     ✓ leaves yarn to the scripts in every workflow 0ms
+   ✓ node version (ADR 0041) (3)
+     ✓ names a bare major version 0ms
+     ✓ satisfies the engines floor 0ms
+     ✓ is the only node version the runner-hosted jobs use 0ms
+ ✓ src/repoHygiene.test.ts (3 tests) 7ms
+ ✓ src/components/narration.test.ts (10 tests) 15ms
+ ✓ src/lib/collections.test.ts (9 tests) 15ms
+ ✓ src/client/flipbookPreferences.test.ts (9 tests) 7ms
+ ✓ src/client/font.test.ts (10 tests) 10ms
+ ✓ src/client/storage.test.ts (22 tests) 17ms
+ ✓ src/lib/yaml.test.ts (11 tests) 10ms
+ ✓ src/lib/markdown.test.ts (19 tests) 11ms
+ ✓ src/i18n/localizedContent.test.ts (9 tests) 12ms
+ ✓ src/pages/routes.test.ts (26 tests) 31ms
+ ✓ src/lib/buildInfo.test.ts (5 tests) 8ms
+ ✓ src/pages/labs.test.ts (8 tests) 12ms
+ ✓ src/ssg/loadContent.test.ts (3 tests) 15ms
+ ✓ src/client/theme.test.ts (7 tests) 7ms
+ ✓ src/lib/frontmatter.test.ts (4 tests) 7ms
+ ✓ src/client/circuitBreaker.test.ts (8 tests) 6ms
+ ✓ src/i18n/locales.test.ts (9 tests) 9ms
+ ✓ src/lib/slug.test.ts (5 tests) 5ms
+ ✓ src/lib/sitemap.test.ts (2 tests) 6ms
+ ✓ src/lib/config.test.ts (6 tests) 6ms
+ ✓ src/components/flipbook.test.ts (10 tests) 9ms
+ ✓ src/client/locale.test.ts (5 tests) 6ms
+ ✓ src/lib/readingTime.test.ts (3 tests) 4ms
+ ✓ src/lib/html.test.ts (3 tests) 4ms
+ ✓ src/lib/feed.test.ts (8 tests) 6ms
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯ Failed Suites 1 ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/versionSync.test.ts > quarantine preapprovals (ADR 0045)
+Error: No test found in suite quarantine preapprovals (ADR 0045)
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed | 41 passed (42)
+      Tests  568 passed (568)
+   Start at  14:47:49
+   Duration  878ms (import 30%, worker 28%, transform 25%, tests 17%)
+
+
+real	0m15.404s
+user	0m25.987s
+sys	0m3.984s
 kushal@fedora:~/src/ts/kphoto$ 
